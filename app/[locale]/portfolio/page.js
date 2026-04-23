@@ -19,33 +19,86 @@ export default async function PortfolioPage() {
   const p = await getTranslations("portfolio");
   const locale = await getLocale();
 
-  const cssClass =
+  const cssHeaderClass =
     locale === "ja"
       ? styles["header-ja"]
       : locale === "ko"
-      ? styles["header-ko"]
-      : locale === "zh-hans" || locale === "zh-Hans"
-      ? styles["header-zhs"]
-      : locale === "zh-hant" || locale === "zh-Hant"
-      ? styles["header-zht"]
-      : locale === "yue"
-      ? styles["header-yue"]
-      : locale === "th"
-      ? styles["header-th"]
-      : locale === "ta"
-      ? styles["header-ta"]
-      : locale.includes("arab") ||
-        locale.includes("Arab") ||
-        locale === "ar" ||
-        locale === "fa" ||
-        locale === "ur" ||
-        locale === "ps" ||
-        locale === "ug"
-      ? styles["header-ar"]
-      : locale.includes("hebr") || locale.includes("Hebr") || locale === "he" || locale === "yi"
-      ? styles["header-he"]
-      : "";
-  const headerStyles = styles.header + (cssClass ? " " + cssClass : "");
+        ? styles["header-ko"]
+        : locale === "zh-hans" || locale === "zh-Hans"
+          ? styles["header-zhs"]
+          : locale === "zh-hant" || locale === "zh-Hant"
+            ? styles["header-zht"]
+            : locale === "yue"
+              ? styles["header-yue"]
+              : locale === "ii"
+                ? styles["header-ii"]
+                : locale === "th"
+                  ? styles["header-th"]
+                  : locale === "lo"
+                    ? styles["header-lo"]
+                    : locale === "km"
+                      ? styles["header-km"]
+                      : locale === "my" || locale === "my-qaag" || locale === "my-Qaag"
+                        ? styles["header-my"]
+                        : locale === "bn" || locale === "as"
+                          ? styles["header-bn"]
+                          : locale.includes("Guru") || locale === "pa"
+                            ? styles["header-pa"]
+                            : locale === "gu"
+                              ? styles["header-gu"]
+                              : locale === "or"
+                                ? styles["header-or"]
+                                : locale === "ta"
+                                  ? styles["header-ta"]
+                                  : locale === "te"
+                                    ? styles["header-te"]
+                                    : locale === "kn"
+                                      ? styles["header-kn"]
+                                      : locale === "ml"
+                                        ? styles["header-ml"]
+                                        : locale === "mni"
+                                          ? styles["header-mni"]
+                                          : locale === "sat"
+                                            ? styles["header-sat"]
+                                            : locale === "si"
+                                              ? styles["header-si"]
+                                              : locale === "dv"
+                                                ? styles["header-dv"]
+                                                : locale === "bo" || locale === "dz"
+                                                  ? styles["header-bo"]
+                                                  : locale.includes("arab") ||
+                                                      locale.includes("Arab") ||
+                                                      locale === "ar" ||
+                                                      locale === "fa" ||
+                                                      locale === "prs" ||
+                                                      locale === "ur" ||
+                                                      locale === "sd" ||
+                                                      locale === "ks" ||
+                                                      locale === "skr" ||
+                                                      locale === "ps" ||
+                                                      locale === "ug" ||
+                                                      locale === "bcc" ||
+                                                      locale === "bqi" ||
+                                                      locale === "ckb" ||
+                                                      locale === "glk" ||
+                                                      locale === "mzn" ||
+                                                      locale === "pnb"
+                                                    ? styles["header-ar"]
+                                                    : locale.includes("hebr") ||
+                                                        locale.includes("Hebr") ||
+                                                        locale === "he" ||
+                                                        locale === "yi"
+                                                      ? styles["header-he"]
+                                                      : locale === "hy"
+                                                        ? styles["header-hy"]
+                                                        : locale === "ka"
+                                                          ? styles["header-ka"]
+                                                          : locale === "am" ||
+                                                              locale === "ti" ||
+                                                              locale === "gez"
+                                                            ? styles["header-am"]
+                                                            : "";
+  const headerStyles = styles.header + (cssHeaderClass ? " " + cssHeaderClass : "");
 
   return (
     <div>

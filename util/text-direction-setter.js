@@ -35,7 +35,6 @@ const right2LeftLanguages = [
   "he" /* 'עברית', Hebrew */,
   "jye" /* 'תימנית-יהודית', Judeo-Yemeni Arabic */,
   "ks" /* 'کٲشُر', Kashmiri */,
-  "ku" /* 'Kurdî / كوردی', Kurdish */,
   "mey" /* 'حسانية', Hassaniya Arabic */,
   "mid" /* 'ࡋࡉࡔࡀࡍࡀ ࡖ ࡌࡀࡍࡃࡀࡉࡉࡀ', Modern Mandaic */,
   "myz" /* 'ࡋࡉࡔࡀࡍࡀ ࡖ ࡌࡀࡍࡃࡀࡉࡉࡀ', Classical Mandaic */,
@@ -173,6 +172,12 @@ const left2RightScripts = [
   "Knda",
   "mlym",
   "Mlym",
+  "mtei",
+  "Mtei",
+  "olck",
+  "Olck",
+  "onao",
+  "Onao",
   "orya",
   "Orya",
   "sinh",
@@ -199,7 +204,11 @@ const isLeft2RightScript = lang => left2RightScripts.some(script => lang.split("
 // TODO: Getting direction automatically according to language used
 const getLanguageDirection = lang => (isRight2LeftLanguage(lang) ? "rtl" : "ltr");
 // TODO: Getting proper direction according to locale used
-const getLocaleDirection = lang =>
-  isLeft2RightScript(lang) ? "ltr" : isRight2LeftScript(lang) ? "rtl" : getLanguageDirection(lang);
+const getLocaleDirection = locale =>
+  isLeft2RightScript(locale)
+    ? "ltr"
+    : isRight2LeftScript(locale)
+      ? "rtl"
+      : getLanguageDirection(locale);
 
-export const direction = lang => getLocaleDirection(lang);
+export const direction = locale => getLocaleDirection(locale);

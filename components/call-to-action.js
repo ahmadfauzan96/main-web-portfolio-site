@@ -13,7 +13,7 @@ export default function CallToAction() {
   return (
     <div className={styles.ctas}>
       <a
-        href="https://www.linkedin.com/in/ahmad-fauzan-bagaskoro-45739216a/"
+        href="https://www.linkedin.com/in/ahmad-fauzan-bagaskoro/"
         className={styles.icon}
         target="_blank"
       >

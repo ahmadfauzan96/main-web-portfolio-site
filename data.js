@@ -109,14 +109,328 @@ export const GYEE_EXCERPTS = [
     excerpt: "Hope you can live the life you want, and enjoy it.",
   },
   {
+    lang: "gv",
+    fonts: ["Noto Sans"],
+    excerpt: "Ta mee ansoor dy vod oo beaghey y vea ta dty aigney, as dy vod oo y ghra.",
+  },
+  {
+    lang: "ga",
+    fonts: ["Noto Sans"],
+    excerpt:
+      "Tá súil agam gur féidir leat an saol atá uait a chaitheamh, agus taitneamh a bhaint as.",
+  },
+  {
+    lang: "gd",
+    fonts: ["Noto Sans"],
+    excerpt:
+      "Tha mi an dòchas gun urrainn dhut a’ bheatha a tha thu ag iarraidh a chaitheamh, agus tlachd fhaighinn innte.",
+  },
+  {
+    lang: "cy",
+    fonts: ["Noto Sans"],
+    excerpt: "Gobeithio y gallwch chi fyw'r bywyd rydych chi ei eisiau, a'i fwynhau.",
+  },
+  {
+    lang: "fr",
+    fonts: ["Noto Sans"],
+    excerpt: "J'espère que vous pouvez vivre la vie que vous voulez, et l'apprécier.",
+  },
+  {
+    lang: "br",
+    fonts: ["Noto Sans"],
+    excerpt: "Speredek eo e c'hellit bevañ ar vuhez a fell deoc'h, ha plijout deoc'h.",
+  },
+  {
+    lang: "co",
+    fonts: ["Noto Sans"],
+    excerpt: "Spergu chì pudete campà a vita chì vulete, è gode di ella.",
+  },
+  {
+    lang: "oc",
+    fonts: ["Noto Sans"],
+    excerpt: "Espèri que poiretz viure la vida que volètz, e la gaudir.",
+  },
+  {
+    lang: "es",
+    fonts: ["Noto Sans"],
+    excerpt: "Espero que puedas vivir la vida que quieres, y disfrutarla.",
+  },
+  {
+    lang: "eu",
+    fonts: ["Noto Sans"],
+    excerpt: "Espero dut nahi duzun bizitza bizi ahal izatea, eta gozatzea.",
+  },
+  {
+    lang: "ca",
+    fonts: ["Noto Sans"],
+    excerpt: "Espero que puguis viure la vida que vols i gaudir-ne.",
+  },
+  {
+    lang: "gl",
+    fonts: ["Noto Sans"],
+    excerpt: "Espero que poidas vivir a vida que desexas e que a disfrutes.",
+  },
+  {
+    lang: "ay",
+    fonts: ["Noto Sans"],
+    excerpt: "Munat jakañ munañamawa, ukat kusistʼañamawa.",
+  },
+  {
+    lang: "qu",
+    fonts: ["Noto Sans"],
+    excerpt: "Suyakuy munasqayki kawsayta kawsanaykipaq, hinaspa kusikuyta.",
+  },
+  {
+    lang: "gn",
+    fonts: ["Noto Sans"],
+    excerpt: "Oha’arõ ikatuha peiko pe tekove peipotáva, ha pevy’a hese.",
+  },
+  {
+    lang: "pt-PT",
+    fonts: ["Noto Sans"],
+    excerpt: "Espero que possa viver a vida que deseja e aproveitá-la.",
+  },
+  {
+    lang: "pt-BR",
+    fonts: ["Noto Sans"],
+    excerpt: "Espero que você possa viver a vida que deseja e aproveitá-la.",
+  },
+  {
+    lang: "nl",
+    fonts: ["Noto Sans"],
+    excerpt: "Ik hoop dat je het leven kunt leiden dat je wilt, en ervan kunt genieten.",
+  },
+  {
+    lang: "fy",
+    fonts: ["Noto Sans"],
+    excerpt: "Hoopje dat jo it libben libje kinne dat jo wolle, en derfan genietsje kinne.",
+  },
+  {
+    lang: "af",
+    fonts: ["Noto Sans"],
+    excerpt: "Hoop jy kan die lewe leef wat jy wil hê, en dit geniet.",
+  },
+  {
+    lang: "lb",
+    fonts: ["Noto Sans"],
+    excerpt: "Hoffentlech kanns du dat Liewen liewen, dat du wëlls, a genéisst et.",
+  },
+  {
+    lang: "it",
+    fonts: ["Noto Sans"],
+    excerpt: "Spero che tu possa vivere la vita che desideri e godertela.",
+  },
+  {
+    lang: "sc",
+    fonts: ["Noto Sans"],
+    excerpt: "Spero chi tu podis vivere sa vida chi tu bolis, e godiri de issu.",
+  },
+  {
+    lang: "de",
+    fonts: ["Noto Sans"],
+    excerpt: "Ich hoffe, du kannst das Leben leben, das du dir wünschst, und es genießen.",
+  },
+  {
+    lang: "is",
+    fonts: ["Noto Sans"],
+    excerpt: "Vonandi getur þú lifað því lífi sem þú vilt og notið þess.",
+  },
+  {
+    lang: "fo",
+    fonts: ["Noto Sans"],
+    excerpt: "Vónandi kanst tú liva tað lívið tú ynskir, og njótir tað.",
+  },
+  {
+    lang: "kl",
+    fonts: ["Noto Sans"],
+    excerpt: "Neriuppunga inuuneq piumasat inuusinnaassagit, aammalu nuannaarutigisinnaallugu.",
+  },
+  {
+    lang: "da",
+    fonts: ["Noto Sans"],
+    excerpt: "Håber du kan leve det liv du ønsker, og nyde det.",
+  },
+  {
     lang: "no",
     fonts: ["Noto Sans"],
     excerpt: "Håper du kan leve det livet du ønsker, og nyte det.",
   },
   {
-    lang: "nl",
+    lang: "sv",
     fonts: ["Noto Sans"],
-    excerpt: "Ik hoop dat je het leven kunt leiden dat je wilt en dat je ervan kunt genieten.",
+    excerpt: "Håper du kan leve det livet du önskar, och njuta av det.",
+  },
+  {
+    lang: "fi",
+    fonts: ["Noto Sans"],
+    excerpt: "Toivottavasti saat elää haluamaasi elämää ja nauttia siitä.",
+  },
+  {
+    lang: "et",
+    fonts: ["Noto Sans"],
+    excerpt: "Loodan, et saad elada elu, mida soovid, ja nautida seda.",
+  },
+  {
+    lang: "lv",
+    fonts: ["Noto Sans"],
+    excerpt: "Ceru, ka varēsi dzīvot tādu dzīvi, kādu vēlies, un izbaudīt to.",
+  },
+  {
+    lang: "lt",
+    fonts: ["Noto Sans"],
+    excerpt: "Tikiuosi, kad galėsi gyventi tokį gyvenimą, kokio nori, ir juo mėgautis.",
+  },
+  {
+    lang: "pl",
+    fonts: ["Noto Sans"],
+    excerpt: "Mam nadzieję, że będziesz mógł żyć tak, jak chcesz, i cieszyć się nim.",
+  },
+  {
+    lang: "cs",
+    fonts: ["Noto Sans"],
+    excerpt: "Doufám, že si užijete život, jaký si přejete, a že si ho budete moci užívat.",
+  },
+  {
+    lang: "sk",
+    fonts: ["Noto Sans"],
+    excerpt: "Dúfam, že budeš môcť žiť život, aký chceš, a užívať si ho.",
+  },
+  {
+    lang: "hu",
+    fonts: ["Noto Sans"],
+    excerpt: "Remélem, hogy olyan életet élhetsz, amilyet szeretnél, és élvezheted is.",
+  },
+  {
+    lang: "al",
+    fonts: ["Noto Sans"],
+    excerpt: "Shpresoj që të mund të jetosh jetën që dëshiron, dhe ta shijosh atë.",
+  },
+  {
+    lang: "ro",
+    fonts: ["Noto Sans"],
+    excerpt: "Sper să poți trăi viața pe care ți-o dorești și să te bucuri de ea.",
+  },
+  {
+    lang: "mt",
+    fonts: ["Noto Sans"],
+    excerpt: "Nittama li tista' tgħix il-ħajja li tixtieq, u tgawdiha.",
+  },
+  {
+    lang: "sl",
+    fonts: ["Noto Sans"],
+    excerpt: "Upam, da lahko živiš življenje, ki si ga želiš, in ga uživaš.",
+  },
+  {
+    lang: "hr",
+    fonts: ["Noto Sans"],
+    excerpt: "Nadam se da možeš živjeti život kakav želiš i uživati ​​u njemu.",
+  },
+  {
+    lang: "bs",
+    fonts: ["Noto Sans"],
+    excerpt: "Nadam se da možeš živjeti život kakav želiš i uživati ​​u njemu.",
+  },
+  {
+    lang: "sr-Latn",
+    fonts: ["Noto Sans"],
+    excerpt: "Nadam se da možeš živeti život kakav želiš i uživati u njemu.",
+  },
+  {
+    lang: "sr-Cyrl",
+    fonts: ["Noto Sans"],
+    excerpt: "Надам се да можеш живети живот какав желиш и уживати у њему.",
+  },
+  {
+    lang: "mk",
+    fonts: ["Noto Sans"],
+    excerpt: "Се надевам дека ќе можеш да го живееш животот што го сакаш и да уживаш во него.",
+  },
+  {
+    lang: "ru",
+    fonts: ["Noto Sans"],
+    excerpt: "Надеюсь, вы сможете прожить жизнь так, как хотите, и наслаждаться ею.",
+  },
+  {
+    lang: "kv",
+    fonts: ["Noto Sans"],
+    excerpt: "Надейтча, мый верманныд овны асланыд кӧсйӧм олӧмӧн, да нимкодясьны сыӧн.",
+  },
+  {
+    lang: "bg",
+    fonts: ["Noto Sans"],
+    excerpt: "Дано можеш да живееш живота, който искаш, и да му се наслаждаваш.",
+  },
+  {
+    lang: "be",
+    fonts: ["Noto Sans"],
+    excerpt:
+      "Спадзяюся, што вы зможаце жыць так, як хочаце, і атрымліваць ад гэтага задавальненне.",
+  },
+  {
+    lang: "uk",
+    fonts: ["Noto Sans"],
+    excerpt: "Сподіваюся, що ти зможеш жити так, як хочеш, і насолоджуватися цим.",
+  },
+  {
+    lang: "el",
+    fonts: ["Noto Sans"],
+    excerpt: "Ελπίζω να μπορέσεις να ζήσεις τη ζωή που θέλεις και να την απολαύσεις.",
+  },
+  {
+    lang: "hy",
+    fonts: ["Noto Sans", "Noto Sans Armenian"],
+    excerpt: "Հուսով եմ՝ կկարողանաս ապրել այնպես, ինչպես ուզում ես, և վայելել այն։",
+  },
+  {
+    lang: "ka",
+    fonts: ["Noto Sans", "Noto Sans Georgian"],
+    excerpt: "იმედია, შეძლებ ისე იცხოვრო, როგორც გინდა და დატკბე ამით.",
+  },
+  {
+    lang: "tr",
+    fonts: ["Noto Sans"],
+    excerpt: "Umarım istediğiniz hayatı yaşar ve bundan keyif alırsınız.",
+  },
+  {
+    lang: "az",
+    fonts: ["Noto Sans"],
+    excerpt: "Ümid edirəm ki, istədiyiniz həyatı yaşaya və bundan zövq ala bilərsiniz.",
+  },
+  {
+    lang: "ku",
+    fonts: ["Noto Sans"],
+    excerpt: "Hêvî dikim ku hûn dikarin jiyana ku hûn dixwazin bijîn, û jê kêfê bikin.",
+  },
+  {
+    lang: "tk",
+    fonts: ["Noto Sans"],
+    excerpt: "Isleýän durmuşyňyzy ýaşap, ondan lezzet alyp biljekdigiňize umyt edýärin.",
+  },
+  {
+    lang: "uz",
+    fonts: ["Noto Sans"],
+    excerpt: "Umid qilamanki, siz xohlagan hayotda yashay olasiz va undan zavqlanasiz.",
+  },
+  {
+    lang: "ky",
+    fonts: ["Noto Sans"],
+    excerpt: "Каалаган жашооңузду жашай аласыз жана андан ырахат аласыз деп үмүттөнөм.",
+  },
+  {
+    lang: "tg",
+    fonts: ["Noto Sans"],
+    excerpt:
+      "Умедворам, ки шумо метавонед зиндагии дилхоҳатонро дошта бошед ва аз он лаззат баред.",
+  },
+  {
+    lang: "kk",
+    fonts: ["Noto Sans"],
+    excerpt: "Қалаған өміріңізді сүріп, ләззат ала аласыз деп үміттенемін.",
+  },
+  {
+    lang: "mn",
+    fonts: ["Noto Sans"],
+    excerpt: "Хүссэн амьдралаараа амьдарч, таашаал авч чадна гэж найдаж байна.",
   },
   {
     lang: "eo",
@@ -139,9 +453,36 @@ export const GYEE_EXCERPTS = [
     excerpt: "Semoga Anda dapat menjalani kehidupan yang Anda inginkan, dan menikmatinya.",
   },
   {
-    lang: "ku-Latn",
-    fonts: ["Noto Sans", "Noto Sans Arabic"],
-    excerpt: "Hêvî dikim ku hûn dikarin jiyana ku hûn dixwazin bijîn, û jê kêfê bikin.",
+    lang: "tl",
+    fonts: ["Noto Sans"],
+    excerpt: "Sana ay mamuhay ka ayon sa gusto mo, at sana ay masiyahan ka rito.",
+  },
+  {
+    lang: "tet",
+    fonts: ["Noto Sans"],
+    excerpt: "Espera katak ita-boot bele moris tuir ita-boot nia hakarak, no goza ida-ne'e.",
+  },
+  {
+    lang: "mi",
+    fonts: ["Noto Sans"],
+    excerpt:
+      "Ko te tumanako ka taea e koe te ora i te oranga e hiahia ana koe, ā, ka koa koe ki taua oranga.",
+  },
+  {
+    lang: "to",
+    fonts: ["Noto Sans"],
+    excerpt: "Faka'amu te ke lava 'o mo'ui 'aki 'a e mo'ui 'oku ke loto ki ai, pea ke fiefia ai.",
+  },
+  {
+    lang: "sm",
+    fonts: ["Noto Sans"],
+    excerpt: "Ou te faʻamoemoe e mafai ona e ola i le olaga e te manaʻo ai, ma ia e fiafia i ai.",
+  },
+  {
+    lang: "ty",
+    fonts: ["Noto Sans"],
+    excerpt:
+      "Te ti'aturi nei au e, e nehenehe ta outou e ora i te oraraa ta outou e hinaaro e e fana'o i te reira.",
   },
   {
     lang: "zh-Hans",
@@ -169,9 +510,40 @@ export const GYEE_EXCERPTS = [
     excerpt: "당신이 원하는 삶을 살 수 있고, 그것을 즐길 수 있기를 바랍니다.",
   },
   {
+    lang: "am",
+    fonts: ["Noto Sans", "Noto Sans Ethiopic"],
+    excerpt: "የምትፈልገውን ህይወት መኖር እንደምትችል ተስፋ አደርጋለሁ፣ እናም በዚህ ህይወት መደሰት ትችላለህ።",
+  },
+  {
+    lang: "ti",
+    fonts: ["Noto Sans", "Noto Sans Ethiopic"],
+    excerpt: "ተስፋ ንገብር ከምቲ ዝደለኻዮ ህይወት ክትነብር፡ ከተስተማቕሮ ድማ።",
+  },
+  {
     lang: "th",
-    fonts: ["Noto Sans", "Noto Sans Thai"],
+    fonts: ["Noto Sans", "Noto Sans Thai Looped"],
     excerpt: "หวังว่าคุณจะใช้ชีวิตตามที่คุณต้องการและเพลิดเพลินไปกับมัน.",
+  },
+  {
+    lang: "lo",
+    fonts: ["Noto Sans", "Noto Sans Lao Looped"],
+    excerpt: "ຫວັງວ່າເຈົ້າຈະສາມາດໃຊ້ຊີວິດທີ່ເຈົ້າຕ້ອງການ, ແລະ ມ່ວນຊື່ນກັບມັນ.",
+  },
+  {
+    lang: "km",
+    fonts: ["Noto Sans", "Noto Sans Khmer"],
+    excerpt: "សង្ឃឹមថាអ្នកអាចរស់នៅក្នុងជីវិតដែលអ្នកចង់បាន ហើយរីករាយជាមួយវា។",
+  },
+  {
+    lang: "my",
+    fonts: ["Noto Sans", "Noto Sans Myanmar"],
+    excerpt:
+      "မင်းလိုချင်တဲ့ဘဝကို နေထိုင်နိုင်ပြီး ပျော်ရွှင်စွာနေထိုင်နိုင်မယ်လို့ မျှော်လင့်ပါတယ်။",
+  },
+  {
+    lang: "shn",
+    fonts: ["Noto Sans", "Noto Sans Myanmar"],
+    excerpt: "မုင်ႈမွင်းဝႃႈ တေလႆႈယူႇၸွမ်းၸၢတ်ႈပၢၼ် ဢၼ်ၸဝ်ႈၵဝ်ႇၶႂ်ႈလႆႈၼၼ်ႉသေ တေလႆႈမူၼ်ႈသိူဝ်းၸွမ်း။",
   },
   {
     lang: "hi",
@@ -195,10 +567,81 @@ export const GYEE_EXCERPTS = [
       "आशास्ति यत् भवन्तः इच्छन्ति जीवनं जीवितुं शक्नुवन्ति, तस्य आनन्दं च लब्धुं शक्नुवन्ति।",
   },
   {
+    lang: "bn",
+    fonts: ["Noto Sans", "Noto Sans Bengali"],
+    excerpt: "আশা করি আপনি আপনার পছন্দের জীবন যাপন করতে পারবেন এবং তা উপভোগ করতে পারবেন।",
+  },
+  {
+    lang: "as",
+    fonts: ["Noto Sans", "Noto Sans Bengali"],
+    excerpt: "আশাকৰোঁ আপুনি বিচৰা জীৱনটো জীয়াই থাকিব পাৰিব, আৰু উপভোগ কৰিব পাৰিব।",
+  },
+  {
+    lang: "pa",
+    fonts: ["Noto Sans", "Noto Sans Gurmukhi"],
+    excerpt: "ਉਮੀਦ ਹੈ ਕਿ ਤੁਸੀਂ ਆਪਣੀ ਮਰਜ਼ੀ ਦੀ ਜ਼ਿੰਦਗੀ ਜੀ ਸਕਦੇ ਹੋ, ਅਤੇ ਇਸਦਾ ਆਨੰਦ ਮਾਣ ਸਕਦੇ ਹੋ।",
+  },
+  {
+    lang: "gu",
+    fonts: ["Noto Sans", "Noto Sans Gujarati"],
+    excerpt: "આશા છે કે તમે તમારી ઈચ્છા મુજબ જીવન જીવી શકશો, અને તેનો આનંદ માણી શકશો.",
+  },
+  {
+    lang: "or",
+    fonts: ["Noto Sans", "Noto Sans Oriya"],
+    excerpt: "ଆଶା କରୁଛି ତୁମେ ନିଜ ଇଚ୍ଛା ଅନୁସାରେ ଜୀବନଯାପନ କରିପାରିବ, ଏବଂ ଏହାକୁ ଉପଭୋଗ କରିପାରିବ।",
+  },
+  {
     lang: "ta",
     fonts: ["Noto Sans", "Noto Sans Tamil"],
     excerpt:
       "நீங்கள் விரும்பும் வாழ்க்கையை நீங்கள் வாழ முடியும், அதை அனுபவிக்க முடியும் என்று நம்புகிறேன்.",
+  },
+  {
+    lang: "te",
+    fonts: ["Noto Sans", "Noto Sans Telugu"],
+    excerpt: "మీరు కోరుకున్న జీవితాన్ని గడుపుతూ, దాన్ని ఆస్వాదించగలరని ఆశిస్తున్నాను.",
+  },
+  {
+    lang: "kn",
+    fonts: ["Noto Sans", "Noto Sans Kannada"],
+    excerpt: "ನೀವು ಬಯಸಿದ ಜೀವನವನ್ನು ನಡೆಸಬಹುದು ಮತ್ತು ಅದನ್ನು ಆನಂದಿಸಬಹುದು ಎಂದು ಭಾವಿಸುತ್ತೇನೆ.",
+  },
+  {
+    lang: "ml",
+    fonts: ["Noto Sans", "Noto Sans Malayalam"],
+    excerpt: "നിങ്ങൾ ആഗ്രഹിക്കുന്ന ജീവിതം നയിക്കാൻ കഴിയുമെന്ന് പ്രതീക്ഷിക്കുന്നു, അത് ആസ്വദിക്കൂ.",
+  },
+  {
+    lang: "mni-Mtei",
+    fonts: ["Noto Sans", "Noto Sans Meetei Mayek", "Noto Sans Bengali"],
+    excerpt: "ꯑꯗꯣꯝꯅꯥ ꯄꯥꯝꯂꯤꯕꯥ ꯄꯨꯟꯁꯤ ꯑꯗꯨ ꯍꯤꯡꯕꯥ ꯉꯃꯒꯅꯤ, ꯑꯃꯁꯨꯡ ꯅꯨꯡꯉꯥꯏꯅꯥ ꯍꯤꯡꯕꯥ ꯉꯃꯒꯅꯤ ꯍꯥꯌꯅꯥ ꯑꯥꯁꯥ ꯇꯧꯔꯤ꯫",
+  },
+  {
+    lang: "sat",
+    fonts: ["Noto Sans", "Noto Sans Ol Chiki"],
+    excerpt: "ᱟᱥᱟᱭᱟᱹᱧ ᱟᱢ ᱡᱟᱦᱟᱸ ᱞᱮᱠᱟᱢ ᱠᱷᱚᱡᱚᱜ ᱠᱟᱱᱟ ᱚᱱᱠᱟᱢ ᱡᱤᱭᱚᱱ ᱠᱷᱟᱱᱰᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ, ᱟᱨ ᱨᱟᱹᱥᱠᱟᱹᱭ ᱢᱮ᱾",
+  },
+  {
+    lang: "si",
+    fonts: ["Noto Sans", "Noto Sans Sinhala"],
+    excerpt: "ඔබට අවශ්‍ය ජීවිතය ගත කළ හැකි යැයි බලාපොරොත්තු වන අතර එය භුක්ති විඳින්න.",
+  },
+  {
+    lang: "bo",
+    fonts: ["Noto Sans", "Noto Serif Tibetan"],
+    excerpt: "ཁྱེད་རང་འདོད་པའི་མི་ཚེ་ཞིག་བསྐྱལ་ཐུབ་པའི་རེ་བ་ཡོད།",
+  },
+  {
+    lang: "dz",
+    fonts: ["Noto Sans", "Noto Serif Tibetan"],
+    excerpt: "ཁྱོད་ཀྱིས་འདོད་པའི་མི་ཚེ་འདི་བསྐྱལ་ཐུབ་པའི་རེ་བ་ཡོད།",
+  },
+  {
+    lang: "dv",
+    fonts: ["Noto Sans", "Noto Sans Thaana"],
+    excerpt:
+      "އުންމީދު ކުރަން ބޭނުންވާ ދިރިއުޅުމެއް އުޅެވޭނެ ކަމަށް، އަދި އެކަން އުފާކޮށްލެވޭނެ ކަމަށް.",
   },
   {
     lang: "ar",
@@ -211,19 +654,19 @@ export const GYEE_EXCERPTS = [
     excerpt: "امیدوارم بتوانید آنطور که می خواهید زندگی کنید و از آن لذت ببرید.",
   },
   {
+    lang: "prs",
+    fonts: ["Noto Sans", "Noto Sans Arabic"],
+    excerpt: "امیدوارم که شما بتوانید زندگی را که میخواهید زندگی کنید و از آن لذت ببرید.",
+  },
+  {
     lang: "ur",
-    fonts: ["Noto Sans", "Noto Sans Arabic", "Noto Nastaliq Urdu"],
+    fonts: ["Noto Sans", "Noto Nastaliq Urdu", "Noto Sans Arabic"],
     excerpt: "امید ہے کہ آپ اپنی مرضی کی زندگی گزار سکتے ہیں، اور اس سے لطف اندوز ہو سکتے ہیں۔",
   },
   {
     lang: "sd",
     fonts: ["Noto Sans", "Noto Sans Arabic"],
     excerpt: "اميد ته توهان پنهنجي مرضي جي زندگي گذاري سگهو ٿا، ۽ ان مان لطف اندوز ٿي سگهو ٿا.",
-  },
-  {
-    lang: "ckb",
-    fonts: ["Noto Sans", "Noto Sans Arabic"],
-    excerpt: "بەهیوای ئەوەی بتوانیت ئەو ژیانە بژیت کە دەتەوێت، و چێژ لێی وەربگریت.",
   },
   {
     lang: "ps",
@@ -237,8 +680,13 @@ export const GYEE_EXCERPTS = [
       "ئۆزىڭىز ئارزۇ قىلغان ھاياتنى ئۆتكۈزۈشىڭىزنى ، ئۇنىڭدىن ھۇزۇرلىنىشىڭىزنى ئۈمىد قىلىمەن.",
   },
   {
+    lang: "ckb",
+    fonts: ["Noto Sans", "Noto Sans Arabic"],
+    excerpt: "بەهیوای ئەوەی بتوانیت ئەو ژیانە بژیت کە دەتەوێت، و چێژ لێی وەربگریت.",
+  },
+  {
     lang: "pa-Arab",
-    fonts: ["Noto Sans", "Noto Sans Arabic", "Noto Nastaliq Urdu"],
+    fonts: ["Noto Sans", "Noto Nastaliq Urdu", "Noto Sans Arabic"],
     excerpt:
       "امید اے کہ تسی اوہ زندگی گزار سکو گے جہڑی تسی چاہندے او، تے اس توں لطف اندوز ہو سکو گے۔",
   },

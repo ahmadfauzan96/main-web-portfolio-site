@@ -24,12 +24,12 @@
 .datetime {
   font-size: 0.9rem;
   font-style: italic;
-  text-align: start;
+  text-align: center;
   color: #e2e2b6;
 }
 
 .description {
-  text-align: start;
+  text-align: center;
   color: #e2e2b6;
 }
 

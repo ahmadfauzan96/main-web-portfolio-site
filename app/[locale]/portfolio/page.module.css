@@ -27,8 +27,24 @@
   font-family: "Noto Sans", "Noto Sans HK", sans-serif;
 }
 
+.header-ii {
+  font-family: "Noto Sans", "Noto Sans Yi", "Noto Sans SC", sans-serif;
+}
+
 .header-th {
   font-family: "Noto Sans", "Noto Sans Thai", sans-serif;
+}
+
+.header-lo {
+  font-family: "Noto Sans", "Noto Sans Lao", sans-serif;
+}
+
+.header-km {
+  font-family: "Noto Sans", "Noto Sans Khmer", sans-serif;
+}
+
+.header-my {
+  font-family: "Noto Sans", "Noto Sans Myanmar", sans-serif;
 }
 
 .header-ar {
@@ -39,8 +55,68 @@
   font-family: "Noto Sans", "Noto Sans Hebrew", sans-serif;
 }
 
+.header-dv {
+  font-family: "Noto Sans", "Noto Sans Thaana", sans-serif;
+}
+
+.header-bn {
+  font-family: "Noto Sans", "Noto Sans Bengali", sans-serif;
+}
+
+.header-pa {
+  font-family: "Noto Sans", "Noto Sans Gurmukhi", "Noto Sans Arabic", sans-serif;
+}
+
+.header-gu {
+  font-family: "Noto Sans", "Noto Sans Gujarati", sans-serif;
+}
+
+.header-or {
+  font-family: "Noto Sans", "Noto Sans Oriya", sans-serif;
+}
+
 .header-ta {
   font-family: "Noto Sans", "Noto Sans Tamil", sans-serif;
+}
+
+.header-te {
+  font-family: "Noto Sans", "Noto Sans Telugu", sans-serif;
+}
+
+.header-kn {
+  font-family: "Noto Sans", "Noto Sans Kannada", sans-serif;
+}
+
+.header-ml {
+  font-family: "Noto Sans", "Noto Sans Malayalam", sans-serif;
+}
+
+.header-mni {
+  font-family: "Noto Sans", "Noto Sans Meetei Mayek", "Noto Sans Bengali", sans-serif;
+}
+
+.header-sat {
+  font-family: "Noto Sans", "Noto Sans Ol Chiki", sans-serif;
+}
+
+.header-si {
+  font-family: "Noto Sans", "Noto Sans Sinhala", sans-serif;
+}
+
+.header-bo {
+  font-family: "Noto Sans", "Noto Serif Tibetan", sans-serif;
+}
+
+.header-hy {
+  font-family: "Noto Sans", "Noto Sans Armenian", sans-serif;
+}
+
+.header-ka {
+  font-family: "Noto Sans", "Noto Sans Georgian", sans-serif;
+}
+
+.header-am {
+  font-family: "Noto Sans", "Noto Sans Ethiopic", sans-serif;
 }
 
 .main {

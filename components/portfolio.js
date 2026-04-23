@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { formatDateTime, nonIANATimeZone } from "@/util/datetime-formatter";
+import { formatDateTime, formatDateTimeJA, nonIANATimeZone } from "@/util/datetime-formatter";
 import { direction } from "@/util/text-direction-setter";
 import ExternalLinkIcon from "@/icons/external-link-icon";
 import ClockIcon from "@/icons/clock-icon";
@@ -17,8 +17,10 @@ export default async function Portfolio({
   description,
 }) {
   const s = await getTranslations("sourceCode");
-  const dateTime =
-    formatDateTime(locale, date, time, timeZone) +
+  const dateTimeFull =
+    (locale === "ja"
+      ? formatDateTimeJA(date, time, timeZone)
+      : formatDateTime(locale, date, time, timeZone)) +
     " " +
     nonIANATimeZone(locale, date, time, timeZone, true);
 
@@ -31,8 +33,10 @@ export default async function Portfolio({
         </a>
       </h3>
       <p className={styles.datetime} dir={direction(locale)}>
-        <time dateTime={dateTime}>{dateTime}</time> <ClockIcon /> {timeZone} (
-        {nonIANATimeZone(locale, date, time, timeZone, false)})
+        <time dateTime={dateTimeFull}>{dateTimeFull}</time>
+      </p>
+      <p className={styles.datetime} dir={direction(locale)}>
+        <ClockIcon /> {timeZone} ({nonIANATimeZone(locale, date, time, timeZone, false)})
       </p>
       <p className={styles.description} dangerouslySetInnerHTML={{ __html: description }} />
       <p className={styles.tools}>
