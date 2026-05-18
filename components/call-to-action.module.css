@@ -1,5 +1,6 @@
 .ctas {
-  padding: 10px 0;
+  padding-block: 10px;
+  padding-inline: 0;
   display: flex;
   justify-content: space-evenly;
 }
@@ -15,6 +16,6 @@
 }
 
 .icon svg {
-  width: 2rem;
-  height: 2rem;
+  inline-size: 2rem;
+  block-size: 2rem;
 }

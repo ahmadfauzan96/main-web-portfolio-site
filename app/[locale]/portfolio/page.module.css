@@ -1,123 +1,33 @@
-.header {
-  text-align: center;
-  padding: 5rem 2.5rem 5rem;
+.page {
+  --gray-rgb: light-dark(0, 255);
+  --gray-alpha-200: light-dark(rgba(var(--gray-rgb), 0.08), rgba(var(--gray-rgb), 0.145));
+  --gray-alpha-100: light-dark(rgba(var(--gray-rgb), 0.05), rgba(var(--gray-rgb), 0.06));
+
+  --button-primary-hover: light-dark(#383838, #ccc);
+  --button-secondary-hover: light-dark(#f2f2f2, #1a1a1a);
 }
 
-.header h1 {
-  padding-bottom: 2.5rem;
+/* @media (prefers-color-scheme: light) {
+  .page {
+    --gray-rgb: 0, 0, 0;
+    --gray-alpha-200: rgba(var(--gray-rgb), 0.08);
+    --gray-alpha-100: rgba(var(--gray-rgb), 0.05);
+
+    --button-primary-hover: #383838;
+    --button-secondary-hover: #f2f2f2;
+  }
 }
 
-.header-ja {
-  font-family: "Noto Sans", "Noto Sans JP", sans-serif;
-}
+@media (prefers-color-scheme: dark) {
+  .page {
+    --gray-rgb: 255, 255, 255;
+    --gray-alpha-200: rgba(var(--gray-rgb), 0.145);
+    --gray-alpha-100: rgba(var(--gray-rgb), 0.06);
 
-.header-ko {
-  font-family: "Noto Sans", "Noto Sans KR", sans-serif;
-}
-
-.header-zhs {
-  font-family: "Noto Sans", "Noto Sans SC", sans-serif;
-}
-
-.header-zht {
-  font-family: "Noto Sans", "Noto Sans TC", sans-serif;
-}
-
-.header-yue {
-  font-family: "Noto Sans", "Noto Sans HK", sans-serif;
-}
-
-.header-ii {
-  font-family: "Noto Sans", "Noto Sans Yi", "Noto Sans SC", sans-serif;
-}
-
-.header-th {
-  font-family: "Noto Sans", "Noto Sans Thai", sans-serif;
-}
-
-.header-lo {
-  font-family: "Noto Sans", "Noto Sans Lao", sans-serif;
-}
-
-.header-km {
-  font-family: "Noto Sans", "Noto Sans Khmer", sans-serif;
-}
-
-.header-my {
-  font-family: "Noto Sans", "Noto Sans Myanmar", sans-serif;
-}
-
-.header-ar {
-  font-family: "Noto Sans", "Noto Sans Arabic", sans-serif;
-}
-
-.header-he {
-  font-family: "Noto Sans", "Noto Sans Hebrew", sans-serif;
-}
-
-.header-dv {
-  font-family: "Noto Sans", "Noto Sans Thaana", sans-serif;
-}
-
-.header-bn {
-  font-family: "Noto Sans", "Noto Sans Bengali", sans-serif;
-}
-
-.header-pa {
-  font-family: "Noto Sans", "Noto Sans Gurmukhi", "Noto Sans Arabic", sans-serif;
-}
-
-.header-gu {
-  font-family: "Noto Sans", "Noto Sans Gujarati", sans-serif;
-}
-
-.header-or {
-  font-family: "Noto Sans", "Noto Sans Oriya", sans-serif;
-}
-
-.header-ta {
-  font-family: "Noto Sans", "Noto Sans Tamil", sans-serif;
-}
-
-.header-te {
-  font-family: "Noto Sans", "Noto Sans Telugu", sans-serif;
-}
-
-.header-kn {
-  font-family: "Noto Sans", "Noto Sans Kannada", sans-serif;
-}
-
-.header-ml {
-  font-family: "Noto Sans", "Noto Sans Malayalam", sans-serif;
-}
-
-.header-mni {
-  font-family: "Noto Sans", "Noto Sans Meetei Mayek", "Noto Sans Bengali", sans-serif;
-}
-
-.header-sat {
-  font-family: "Noto Sans", "Noto Sans Ol Chiki", sans-serif;
-}
-
-.header-si {
-  font-family: "Noto Sans", "Noto Sans Sinhala", sans-serif;
-}
-
-.header-bo {
-  font-family: "Noto Sans", "Noto Serif Tibetan", sans-serif;
-}
-
-.header-hy {
-  font-family: "Noto Sans", "Noto Sans Armenian", sans-serif;
-}
-
-.header-ka {
-  font-family: "Noto Sans", "Noto Sans Georgian", sans-serif;
-}
-
-.header-am {
-  font-family: "Noto Sans", "Noto Sans Ethiopic", sans-serif;
-}
+    --button-primary-hover: #ccc;
+    --button-secondary-hover: #1a1a1a;
+  }
+} */
 
 .main {
   display: flex;
@@ -129,6 +39,5 @@
   flex-direction: row;
   justify-content: space-around;
   flex-wrap: wrap;
-  padding-left: 25px;
-  padding-right: 25px;
+  padding-inline: 25px;
 }

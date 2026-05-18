@@ -8,17 +8,18 @@ import styles from "./navigation-bar.module.css";
 export default function NavigationBar() {
   const pathname = usePathname();
   const n = useTranslations("navbar");
+  const cssClasses = path => styles.link + (pathname === path ? " " + styles.active : "");
 
   return (
     <nav className={styles.nav}>
       <ThemeSwitcher />
       <ul>
-        <li className={styles.link + (pathname === "/" ? " " + styles.active : "")}>
+        <li className={cssClasses("/")}>
           <Link href="/">
             <p>{n("home")}</p>
           </Link>
         </li>
-        <li className={styles.link + (pathname === "/portfolio" ? " " + styles.active : "")}>
+        <li className={cssClasses("/portfolio")}>
           <Link href="/portfolio">
             <p>{n("portfolio")}</p>
           </Link>

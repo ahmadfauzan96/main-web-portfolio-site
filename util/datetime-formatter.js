@@ -162,16 +162,17 @@ export const formatDateTimeGN = (date, time, tz) => formatDateTime("gn", date, t
 
 // * Pacific Islands
 export const formatDateTimeMI = (date, time, tz) => formatDateTime("mi", date, time, tz);
+export const formatDateTimeTO = (date, time, tz) => formatDateTime("to", date, time, tz);
+export const formatDateTimeSM = (date, time, tz) => formatDateTime("sm", date, time, tz);
+export const formatDateTimeTY = (date, time, tz) => formatDateTime("ty", date, time, tz);
+export const formatDateTimeNA = (date, time, tz) => formatDateTime("na", date, time, tz);
 export const formatDateTimeFJ = (date, time, tz) => formatDateTime("fj", date, time, tz);
 export const formatDateTimeBI = (date, time, tz) => formatDateTime("bi", date, time, tz);
 export const formatDateTimeCH = (date, time, tz) => formatDateTime("ch", date, time, tz);
 export const formatDateTimeMH = (date, time, tz) => formatDateTime("mh", date, time, tz);
 export const formatDateTimeNG = (date, time, tz) => formatDateTime("ng", date, time, tz);
 export const formatDateTimeHO = (date, time, tz) => formatDateTime("ho", date, time, tz);
-export const formatDateTimeNA = (date, time, tz) => formatDateTime("na", date, time, tz);
-export const formatDateTimeSM = (date, time, tz) => formatDateTime("sm", date, time, tz);
-export const formatDateTimeTO = (date, time, tz) => formatDateTime("to", date, time, tz);
-export const formatDateTimeTY = (date, time, tz) => formatDateTime("ty", date, time, tz);
+export const formatDateTimeHAW = (date, time, tz) => formatDateTime("haw", date, time, tz);
 
 // * Western European
 export const formatDateTimeEN = (date, time, tz) => formatDateTime("en", date, time, tz);
@@ -269,6 +270,7 @@ export const formatDateTimeSD = (date, time, tz) => formatDateTime("sd", date, t
 export const formatDateTimeKS = (date, time, tz) => formatDateTime("ks", date, time, tz);
 export const formatDateTimePS = (date, time, tz) => formatDateTime("ps", date, time, tz);
 export const formatDateTimeUG = (date, time, tz) => formatDateTime("ug", date, time, tz);
+export const formatDateTimeMZN = (date, time, tz) => formatDateTime("mzn", date, time, tz);
 export const formatDateTimeCKB = (date, time, tz) => formatDateTime("ckb", date, time, tz);
 export const formatDateTimeHE = (date, time, tz) => formatDateTime("he", date, time, tz);
 export const formatDateTimeYI = (date, time, tz) => formatDateTime("yi", date, time, tz);

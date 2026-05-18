@@ -1,9 +1,10 @@
 .footer {
   text-align: center;
-  margin: 5rem 0;
+  margin-block: 5rem;
+  margin-inline: 0;
 }
 
 .footer p {
-  margin-bottom: 50px;
+  margin-block-end: 50px;
   font-size: 1.25rem;
 }

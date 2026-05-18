@@ -14,13 +14,7 @@ export const addComma = (lang, array, element) =>
       : lang.startsWith("ar") ||
           lang.startsWith("fa") ||
           lang.startsWith("ur") ||
-          (lang.startsWith("sd") && (!lang.includes("deva") || !lang.includes("Deva"))) ||
-          (lang.startsWith("ku") &&
-            (!lang.includes("latn") ||
-              !lang.includes("Latn") ||
-              !lang.includes("cyrl") ||
-              !lang.includes("Cyrl"))) ||
-          ((lang.startsWith("ks") || lang.startsWith("skr")) &&
+          ((lang.startsWith("sd") || lang.startsWith("ks") || lang.startsWith("skr")) &&
             (!lang.includes("deva") || !lang.includes("Deva"))) ||
           lang.startsWith("ps") ||
           lang.startsWith("ug") ||
@@ -34,9 +28,7 @@ export const addComma = (lang, array, element) =>
           lang.includes("arab") ||
           lang.includes("Arab")
         ? addCommaARA(array, element)
-        : (lang.startsWith("jv") && !lang.includes("java") && !lang.includes("Java")) ||
-            lang.includes("java") ||
-            lang.includes("Java")
+        : lang.includes("java") || lang.includes("Java")
           ? addCommaJAV(array, element)
           : lang.startsWith("bo") ||
               lang.startsWith("dz") ||

@@ -28,8 +28,7 @@ export default async function Portfolio({
     <div className={styles.container}>
       <h3 className={styles.title}>
         <a href={link} target="_blank">
-          <span dangerouslySetInnerHTML={{ __html: title }} />{" "}
-          <ExternalLinkIcon dir={direction(locale)} />
+          {title} <ExternalLinkIcon dir={direction(locale)} />
         </a>
       </h3>
       <p className={styles.datetime} dir={direction(locale)}>

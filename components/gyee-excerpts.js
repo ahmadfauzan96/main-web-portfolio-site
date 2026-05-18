@@ -11,7 +11,12 @@ export default async function GyeeExcerpts() {
       <ul className={styles.content}>
         {GYEE_EXCERPTS.map(({ lang, fonts, excerpt }) => (
           <li key={lang}>
-            <div lang={lang} dir={direction(lang)} style={{ fontFamily: fonts }}>
+            <div
+              lang={lang}
+              dir={direction(lang)}
+              style={{ fontFamily: fonts, lineHeight: "1.5" }}
+              suppressHydrationWarning={true}
+            >
               {excerpt}
             </div>
           </li>

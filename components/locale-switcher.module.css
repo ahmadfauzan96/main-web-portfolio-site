@@ -4,10 +4,6 @@
   }
 }
 
-.switcher label:dir(ltr) {
-  margin-right: 1rem;
-}
-
-.switcher label:dir(rtl) {
-  margin-left: 1rem;
+.switcher label {
+  margin-inline-end: 1rem;
 }

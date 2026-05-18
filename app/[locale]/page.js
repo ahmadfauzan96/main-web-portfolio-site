@@ -1,6 +1,6 @@
-export const runtime = "edge";
+// export const runtime = "edge";
 
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/routing";
 import { addComma } from "@/util/comma-formatter";
 import { SKILLS } from "@/data";
@@ -23,6 +23,9 @@ export async function generateMetadata() {
 
 export default async function HomePage({ params }) {
   const { locale } = await params;
+
+  // * Enable static rendering
+  setRequestLocale(locale);
 
   const a = await getTranslations("aboutMe");
   const s = await getTranslations("skillsAndKnowledge");

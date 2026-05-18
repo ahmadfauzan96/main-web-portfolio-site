@@ -1,12 +1,13 @@
 .container {
   margin: auto;
-  padding: auto 50px;
+  padding-inline: 50px;
 }
 
 .title {
   text-align: center;
   font-style: italic;
-  padding: 15px 50px;
+  padding-block: 15px;
+  padding-inline: 50px;
 }
 
 .title a {
@@ -25,8 +26,9 @@
 }
 
 .content li div {
-  padding: auto 25rem;
-  margin: 5px 15px 5px;
-  width: 200px;
+  padding-inline: 25px;
+  margin-block: 5px;
+  margin-inline: 15px;
+  inline-size: 200px;
   text-align: start;
 }
