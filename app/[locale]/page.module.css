@@ -5,6 +5,17 @@
 
   --button-primary-hover: light-dark(#383838, #ccc);
   --button-secondary-hover: light-dark(#f2f2f2, #1a1a1a);
+
+  @supports (color: oklch(0% 0 0)) {
+    --button-primary-hover: light-dark(
+      oklch(34.07% 0.00004 271.152),
+      oklch(84.522% 0.0001 271.152)
+    );
+    --button-secondary-hover: light-dark(
+      oklch(96.115% 0.00011 271.152),
+      oklch(21.779% 0.00002 271.152)
+    );
+  }
 }
 
 /* @media (prefers-color-scheme: light) {
@@ -64,7 +75,6 @@
   margin-inline: 25px;
   /* padding: 20px auto 20px; */
   padding-block: 20px;
-  padding-inline: auto;
 }
 
 .introduction p {
@@ -78,6 +88,12 @@
 
 .portfolio a:hover h1 {
   color: light-dark(#e2e2b6, #03346e);
+  background-color: light-dark(#03346e, #e2e2b6);
+  @supports (color: oklch(0% 0 0)) {
+    color: light-dark(oklch(90.172% 0.05771 107.539), oklch(33.318% 0.11207 256.531));
+    background-color: light-dark(oklch(33.318% 0.11207 256.531), oklch(90.172% 0.05771 107.539));
+  }
+  border-radius: 50%;
 }
 
 @media screen and (max-width: 1200px) {
@@ -105,8 +121,7 @@
 
   .introduction {
     /* padding: 10px 100px 25px; */
-    padding-block-start: 10px;
+    padding-block: 10px 25px;
     padding-inline: 100px;
-    padding-block-end: 25px;
   }
 }

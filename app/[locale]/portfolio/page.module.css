@@ -5,6 +5,17 @@
 
   --button-primary-hover: light-dark(#383838, #ccc);
   --button-secondary-hover: light-dark(#f2f2f2, #1a1a1a);
+
+  @supports (color: oklch(0% 0 0)) {
+    --button-primary-hover: light-dark(
+      oklch(34.07% 0.00004 271.152),
+      oklch(84.522% 0.0001 271.152)
+    );
+    --button-secondary-hover: light-dark(
+      oklch(96.115% 0.00011 271.152),
+      oklch(21.779% 0.00002 271.152)
+    );
+  }
 }
 
 /* @media (prefers-color-scheme: light) {

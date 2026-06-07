@@ -9,10 +9,15 @@
   background-color: transparent;
   border: none;
   color: light-dark(#021526, #e2e2b6);
+  @supports (color: oklch(0% 0 0)) {
+    color: light-dark(oklch(18.969% 0.04391 246.281), oklch(90.172% 0.05771 107.539));
+  }
 }
 
 .icon:hover {
-  color: light-dark(#304c89, #ab8b09);
+  @supports (color: oklch(0% 0 0)) {
+    color: light-dark(oklch(42.705% 0.10687 263.902), oklch(64.797% 0.13064 92.151));
+  }
 }
 
 .icon svg {

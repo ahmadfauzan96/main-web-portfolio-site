@@ -13,12 +13,23 @@
   block-size: 2.5rem;
   border-color: light-dark(#1f2937, #e2e2b6);
   color: light-dark(#1f2937, #e2e2b6);
+  @supports (color: oklch(0% 0 0)) {
+    border-color: light-dark(oklch(27.808% 0.02963 256.871), oklch(90.172% 0.05771 107.539));
+    color: light-dark(oklch(27.808% 0.02963 256.871), oklch(90.172% 0.05771 107.539));
+  }
 }
 
 .button:hover {
   background-color: light-dark(#e8e5da, #304c89);
+  @supports (color: oklch(0% 0 0)) {
+    background-color: light-dark(oklch(92.122% 0.01496 94.236), oklch(42.705% 0.10687 263.902));
+  }
 }
 
 .button svg {
   display: block;
+  color: light-dark(#03346e, #e2e2b6);
+  @supports (color: oklch(0% 0 0)) {
+    color: light-dark(oklch(33.318% 0.11207 256.531), oklch(90.172% 0.05771 107.539));
+  }
 }
