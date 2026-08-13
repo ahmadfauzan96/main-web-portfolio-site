@@ -5,6 +5,21 @@ import ExternalLinkIcon from "@/icons/external-link-icon";
 import ClockIcon from "@/icons/clock-icon";
 import styles from "./portfolio.module.css";
 
+/**
+ * @typedef {Object} PortfolioProps
+ * @property {string} link - The URL of the portfolio.
+ * @property {string} sourceCode - The URL of the source code for the portfolio.
+ * @property {string[]} tools - The tools used in the portfolio.
+ * @property {string} date - The date when the portfolio was created.
+ * @property {string} time - The time when the portfolio was created.
+ * @property {string} timeZone - The time zone of the portfolio creation.
+ * @property {string} locale - The locale for formatting.
+ * @property {string} title - The title of the portfolio.
+ * @property {string} description - The description of the portfolio.
+ */
+/**
+ * @param {PortfolioProps} props
+ */
 export default async function Portfolio({
   link,
   sourceCode,

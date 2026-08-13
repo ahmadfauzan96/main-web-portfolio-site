@@ -20,7 +20,7 @@ export default async function Header() {
         </header>
       );
 
-    case "zh-hans" || "zh-Hans":
+    case "zh-Hans":
       return (
         <header className={headerStyles}>
           <h1>
@@ -30,7 +30,7 @@ export default async function Header() {
         </header>
       );
 
-    case "zh-hant" || "zh-Hant":
+    case "zh-Hant":
       return (
         <header className={headerStyles}>
           <h1>

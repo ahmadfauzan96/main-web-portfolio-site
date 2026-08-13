@@ -12,17 +12,17 @@ export default function ThemeSwitcher() {
 
   useEffect(() => setMount(true), []);
 
-  return (
-    mount && (
-      <div className={styles.switcher} suppressHydrationWarning={true}>
-        <button
-          onClick={() => setTheme(currentTheme === "dark" ? "light" : "dark")}
-          type="button"
-          className={styles.button}
-        >
-          {currentTheme === "light" ? <DarkThemeIcon /> : <LightThemeIcon />}
-        </button>
-      </div>
-    )
+  return mount ? (
+    <div className={styles.switcher} suppressHydrationWarning={true}>
+      <button
+        onClick={() => setTheme(currentTheme === "dark" ? "light" : "dark")}
+        type="button"
+        className={styles.button}
+      >
+        {currentTheme === "light" ? <DarkThemeIcon /> : <LightThemeIcon />}
+      </button>
+    </div>
+  ) : (
+    <></>
   );
 }

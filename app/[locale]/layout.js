@@ -42,6 +42,7 @@ export default async function LocaleLayout({ children, params }) {
           attribute="class" // ! important
           defaultTheme="system"
           enableSystem={true}
+          enableColorScheme={true}
           disableTransitionOnChange={false}
         >
           <NextIntlClientProvider messages={messages}>{children}</NextIntlClientProvider>

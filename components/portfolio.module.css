@@ -3,24 +3,33 @@
   margin: 2.5rem;
   block-size: auto;
   inline-size: 25rem;
-  background-color: #756f5a;
-  @supports (color: oklch(0% 0 0)) {
-    background-color: oklch(54.115% 0.03214 93.971);
+  background-color: #756f5aff;
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    background-color: oklch(54.115% 0.03214 93.971 / 1);
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    background-color: color(display-p3 0.4548 0.4361 0.3618 / 1);
   }
   border-radius: 10%;
 }
 
 .container:dir(ltr) {
-  box-shadow: 10px 5px 5px #a09a8a;
-  @supports (color: oklch(0% 0 0)) {
-    box-shadow: 10px 5px 5px oklch(68.677% 0.02381 89.852);
+  box-shadow: 10px 5px 5px #a09a8aff;
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    box-shadow: 10px 5px 5px oklch(68.677% 0.02381 89.852 / 1);
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    box-shadow: 10px 5px 5px color(display-p3 0.6234 0.6047 0.5476 / 1);
   }
 }
 
 .container:dir(rtl) {
-  box-shadow: -10px 5px 5px #a09a8a;
-  @supports (color: oklch(0% 0 0)) {
-    box-shadow: -10px 5px 5px oklch(68.677% 0.02381 89.852);
+  box-shadow: -10px 5px 5px #a09a8aff;
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    box-shadow: -10px 5px 5px oklch(68.677% 0.02381 89.852 / 1);
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    box-shadow: -10px 5px 5px color(display-p3 0.6234 0.6047 0.5476 / 1);
   }
 }
 
@@ -30,16 +39,22 @@
 }
 
 .title a {
-  color: #e2e2b6;
-  @supports (color: oklch(0% 0 0)) {
-    color: oklch(90.172% 0.05771 107.539);
+  color: #e2e2b6ff;
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    color: oklch(90.172% 0.05771 107.539 / 1);
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    color: color(display-p3 0.8863 0.8863 0.7314 / 1);
   }
 }
 
 .title a:hover {
-  color: #03346e;
-  @supports (color: oklch(0% 0 0)) {
-    color: oklch(33.318% 0.11207 256.531);
+  color: #03346eff;
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    color: oklch(33.318% 0.11207 256.531 / 1);
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    color: color(display-p3 0.0772 0.2004 0.4162 / 1);
   }
 }
 
@@ -47,17 +62,23 @@
   font-size: 0.9rem;
   font-style: italic;
   text-align: center;
-  color: #e2e2b6;
-  @supports (color: oklch(0% 0 0)) {
-    color: oklch(90.172% 0.05771 107.539);
+  color: #e2e2b6ff;
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    color: oklch(90.172% 0.05771 107.539 / 1);
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    color: color(display-p3 0.8863 0.8863 0.7314 / 1);
   }
 }
 
 .description {
   text-align: center;
-  color: #e2e2b6;
-  @supports (color: oklch(0% 0 0)) {
-    color: oklch(90.172% 0.05771 107.539);
+  color: #e2e2b6ff;
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    color: oklch(90.172% 0.05771 107.539 / 1);
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    color: color(display-p3 0.8863 0.8863 0.7314 / 1);
   }
 }
 
@@ -71,9 +92,18 @@
 }
 
 .tool {
-  background-color: light-dark(#3df5f5, #228686);
-  @supports (color: oklch(0% 0 0)) {
-    background-color: light-dark(oklch(88.364% 0.13997 194.959), oklch(56.581% 0.08751 195.006));
+  background-color: light-dark(#3df5f5ff, #228686ff);
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    background-color: light-dark(
+      oklch(88.364% 0.13997 194.959 / 1),
+      oklch(56.581% 0.08751 195.006 / 1)
+    );
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    background-color: light-dark(
+      color(display-p3 0.4851 0.9473 0.9539 / 1),
+      color(display-p3 0.2612 0.5179 0.5216 / 1)
+    );
   }
   display: inline-block;
   padding-block: 1.5px;
@@ -83,72 +113,104 @@
   font-size: 0.9rem;
 }
 
-.tool:dir(ltr) {
-  box-shadow: 2.5px 2.5px 2.5px light-dark(#228686, #3df5f5);
-  @supports (color: oklch(0% 0 0)) {
-    box-shadow: 2.5px 2.5px 2.5px
-      light-dark(oklch(56.581% 0.08751 195.006), oklch(88.364% 0.13997 194.959));
-  }
-}
-
-.tool:dir(rtl) {
-  box-shadow: -2.5px 2.5px 2.5px light-dark(#228686, #3df5f5);
-  @supports (color: oklch(0% 0 0)) {
-    box-shadow: -2.5px 2.5px 2.5px
-      light-dark(oklch(56.581% 0.08751 195.006), oklch(88.364% 0.13997 194.959));
-  }
-}
-
 .source-code {
   text-align: center;
   padding-block: 10px;
 }
 
 .source-code a {
-  background-color: light-dark(#3df5f5, #228686);
-  @supports (color: oklch(0% 0 0)) {
-    background-color: light-dark(oklch(88.364% 0.13997 194.959), oklch(56.581% 0.08751 195.006));
+  background-color: light-dark(#3df5f5ff, #228686ff);
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    background-color: light-dark(
+      oklch(88.364% 0.13997 194.959 / 1),
+      oklch(56.581% 0.08751 195.006 / 1)
+    );
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    background-color: light-dark(
+      color(display-p3 0.4851 0.9473 0.9539 / 1),
+      color(display-p3 0.2612 0.5179 0.5216 / 1)
+    );
   }
   border-radius: 10%;
 }
 
+.tool:dir(ltr),
 .source-code a:dir(ltr) {
-  box-shadow: 2.5px 2.5px 2.5px light-dark(#228686, #3df5f5);
-  @supports (color: oklch(0% 0 0)) {
+  box-shadow: 2.5px 2.5px 2.5px light-dark(#228686ff, #3df5f5ff);
+  @supports (color: oklch(0% 0 0 / 0.5)) {
     box-shadow: 2.5px 2.5px 2.5px
-      light-dark(oklch(56.581% 0.08751 195.006), oklch(88.364% 0.13997 194.959));
+      light-dark(oklch(56.581% 0.08751 195.006 / 1), oklch(88.364% 0.13997 194.959 / 1));
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    box-shadow: 2.5px 2.5px 2.5px
+      light-dark(
+        color(display-p3 0.2612 0.5179 0.5216 / 1),
+        color(display-p3 0.4851 0.9473 0.9539 / 1)
+      );
   }
 }
 
+.tool:dir(rtl),
 .source-code a:dir(rtl) {
-  box-shadow: -2.5px 2.5px 2.5px light-dark(#228686, #3df5f5);
-  @supports (color: oklch(0% 0 0)) {
+  box-shadow: -2.5px 2.5px 2.5px light-dark(#228686ff, #3df5f5ff);
+  @supports (color: oklch(0% 0 0 / 0.5)) {
     box-shadow: -2.5px 2.5px 2.5px
-      light-dark(oklch(56.581% 0.08751 195.006), oklch(88.364% 0.13997 194.959));
+      light-dark(oklch(56.581% 0.08751 195.006 / 1), oklch(88.364% 0.13997 194.959 / 1));
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    box-shadow: -2.5px 2.5px 2.5px
+      light-dark(
+        color(display-p3 0.2612 0.5179 0.5216 / 1),
+        color(display-p3 0.4851 0.9473 0.9539 / 1)
+      );
   }
 }
 
 .source-code a:hover {
-  background-color: light-dark(#228686, #3df5f5);
-  color: light-dark(#e2e2b6, #03346e);
+  background-color: light-dark(#228686ff, #3df5f5ff);
+  color: light-dark(#e2e2b6ff, #03346eff);
   @supports (color: oklch(0% 0 0)) {
     background-color: light-dark(oklch(56.581% 0.08751 195.006), oklch(88.364% 0.13997 194.959));
     color: light-dark(oklch(90.172% 0.05771 107.539), oklch(33.318% 0.11207 256.531));
   }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    background-color: light-dark(
+      color(display-p3 0.2612 0.5179 0.5216 / 1),
+      color(display-p3 0.4851 0.9473 0.9539 / 1)
+    );
+    color: light-dark(
+      color(display-p3 0.8863 0.8863 0.7314 / 1) color(display-p3 0.0772 0.2004 0.4162 / 1)
+    );
+  }
 }
 
 .source-code a:hover:dir(ltr) {
-  box-shadow: 2.5px 2.5px 2.5px light-dark(#3df5f5, #228686);
+  box-shadow: 2.5px 2.5px 2.5px light-dark(#3df5f5ff, #228686ff);
   @supports (color: oklch(0% 0 0)) {
     box-shadow: 2.5px 2.5px 2.5px
       light-dark(oklch(88.364% 0.13997 194.959), oklch(56.581% 0.08751 195.006));
   }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    box-shadow: 2.5px 2.5px 2.5px
+      light-dark(
+        color(display-p3 0.4851 0.9473 0.9539 / 1),
+        color(display-p3 0.2612 0.5179 0.5216 / 1)
+      );
+  }
 }
 
 .source-code a:hover:dir(rtl) {
-  box-shadow: -2.5px 2.5px 2.5px light-dark(#3df5f5, #228686);
+  box-shadow: -2.5px 2.5px 2.5px light-dark(#3df5f5ff, #228686ff);
   @supports (color: oklch(0% 0 0)) {
     box-shadow: -2.5px 2.5px 2.5px
       light-dark(oklch(88.364% 0.13997 194.959), oklch(56.581% 0.08751 195.006));
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    box-shadow: -2.5px 2.5px 2.5px
+      light-dark(
+        color(display-p3 0.4851 0.9473 0.9539 / 1),
+        color(display-p3 0.2612 0.5179 0.5216 / 1)
+      );
   }
 }

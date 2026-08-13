@@ -6,6 +6,11 @@ import styles from "./gyee-excerpts.module.css";
 export default async function GyeeExcerpts() {
   const e = await getTranslations("gyeeExcerpts");
 
+  /**
+   * Return a shuffled copy of any given array.
+   * @param {T[]} array Any array that needs to be shuffled.
+   * @template T
+   */
   function shuffle(array) {
     const shuffledArray = [...array];
     // * Fisher-Yates / Durstenfeld Shuffle Algorithm

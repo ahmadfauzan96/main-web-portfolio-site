@@ -13,9 +13,18 @@ export default function LocaleSwitcher() {
   const pathname = usePathname();
   const { push } = useRouter();
 
+  /**
+   * Determine the font family based on the provided language code.
+   * @param {string} lang The language code.
+   * @return {string} The font family for the specified language.
+   */
   const localeSelectorFont = lang =>
     nonLGCFont(lang) ? `"Noto Sans", ${nonLGCFont(lang)}, sans-serif` : `"Noto Sans", sans-serif`;
 
+  /**
+   * Change the locale of the application.
+   * @param {string} locale The locale code.
+   */
   function changeLocale(locale) {
     // * the usePathname() and useRouter() hook from from "next/navigation"
     // const pathnameArray = pathname.split("/");

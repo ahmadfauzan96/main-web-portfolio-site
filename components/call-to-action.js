@@ -5,6 +5,10 @@ import EmailIcon from "@/icons/email-icon";
 import styles from "./call-to-action.module.css";
 
 export default function CallToAction() {
+  /**
+   *
+   * @param {MouseEvent<HTMLAnchorElement, MouseEvent>} e - The mouse event triggered by clicking the email link.
+   */
   function openMailInNewTab(e) {
     e.preventDefault();
     window.open("mailto:92.ahmadfauzanbagaskoro@gmail.com", "mail");

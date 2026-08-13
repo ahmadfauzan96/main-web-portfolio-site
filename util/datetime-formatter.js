@@ -1,5 +1,11 @@
 import { fromZonedTime } from "date-fns-tz";
 // const fromZonedTime = (dateTime, tz) => Temporal.PlainDateTime.from(dateTime).toZonedDateTime(tz);
+
+/**
+ * Creates configuration options for date and time formatting based on the specified parameters.
+ * @param {boolean} hour12 Whether the time is using 12-hour or 24-hour style.
+ * @param {string} timeZone IANA time zone identifier.
+ */
 const configOptions = (hour12, timeZone) => ({
   year: "numeric",
   month: "long",
@@ -9,10 +15,14 @@ const configOptions = (hour12, timeZone) => ({
   minute: "2-digit",
   // dateStyle: "full",
   // timeStyle: "full",
-  hour12,
   timeZone,
+  hour12,
 });
 
+/**
+ * Determines whether a given locale uses 12-hour time format.
+ * @param {string} locale The locale code.
+ */
 const is12Hour = locale => {
   const { hourCycle, hour12 } = new Intl.DateTimeFormat(locale, {
     timeStyle: "full",
@@ -20,8 +30,13 @@ const is12Hour = locale => {
   return hour12 ?? (hourCycle === "h12" || hourCycle === "h11");
 };
 
-// * format date: yyyy-mm-dd || yyyy/mm/dd || yyyy-m-d || yyyy/m/d
-// * format time: hh:mm || hh:m || h:mm || h:m
+/**
+ * Formats a given date and time according to the specified locale and time zone.
+ * @param {string} locale The locale code.
+ * @param {string} date Format: "yyyy-mm-dd", "yyyy/mm/dd", "yyyy-m-d", or "yyyy/m/d".
+ * @param {string} time Format: "hh:mm", "hh:m", "h:mm", or "h:m".
+ * @param {string} timeZone IANA time zone identifier.
+ */
 export const formatDateTime = (locale, date, time, timeZone) =>
   new Intl.DateTimeFormat(locale, configOptions(is12Hour(locale), timeZone)).format(
     fromZonedTime(`${date} ${time}`, timeZone),
@@ -29,6 +44,14 @@ export const formatDateTime = (locale, date, time, timeZone) =>
 
 // * the non-IANA time zone name is obtained by formatting the date with the "full" or "long" timeStyle
 // * and extracting the timeZoneName part from the formatted string
+/**
+ * Gets the non-IANA time zone name for a given date and time.
+ * @param {string} locale The locale code.
+ * @param {string} date Format: "yyyy-mm-dd", "yyyy/mm/dd", "yyyy-m-d", or "yyyy/m/d".
+ * @param {string} time Format: "hh:mm", "hh:m", "h:mm", or "h:m".
+ * @param {string} timeZone IANA time zone identifier.
+ * @param {boolean} timeStyleIsFull Whether the time style is "long" or "full".
+ */
 export const nonIANATimeZone = (locale, date, time, timeZone, timeStyleIsFull) =>
   Intl.DateTimeFormat(locale, { timeStyle: timeStyleIsFull ? "full" : "long", timeZone })
     .formatToParts(fromZonedTime(`${date} ${time}`, timeZone))
@@ -37,6 +60,13 @@ export const nonIANATimeZone = (locale, date, time, timeZone, timeStyleIsFull) =
   new Intl.DateTimeFormat(locale, { timeZone }).resolvedOptions().timeZone;
 
 // * South East Asian
+/**
+ * Formats a date and time in Indonesian locale.
+ * @param {string} date Format: "yyyy-mm-dd", "yyyy/mm/dd", "yyyy-m-d", or "yyyy/m/d".
+ * @param {string} time Format: "hh:mm", "hh:m", "h:mm", or "h:m".
+ * @param {string} tz IANA time zone identifier.
+ * @return {string} The formatted date and time.
+ */
 export const formatDateTimeID = (date, time, tz) => formatDateTime("id", date, time, tz);
 export const formatDateTimeJV = (date, time, tz) => formatDateTime("jv", date, time, tz);
 export const formatDateTimeSU = (date, time, tz) => formatDateTime("su", date, time, tz);
@@ -52,6 +82,13 @@ export const formatDateTimeMYZ = (date, time, tz) => formatDateTime("my-Qaag", d
 export const formatDateTimeTET = (date, time, tz) => formatDateTime("tet", date, time, tz);
 
 // * East Asian
+/**
+ * Formats a date and time in Japanese locale.
+ * @param {string} date Format: "yyyy-mm-dd", "yyyy/mm/dd", "yyyy-m-d", or "yyyy/m/d".
+ * @param {string} time Format: "hh:mm", "hh:m", "h:mm", or "h:m".
+ * @param {string} tz IANA time zone identifier.
+ * @return {string} The formatted date and time.
+ */
 export const formatDateTimeJA = (date, time, tz) =>
   formatDateTime("ja-u-ca-japanese", date, time, tz);
 export const formatDateTimeKO = (date, time, tz) => formatDateTime("ko", date, time, tz);
@@ -67,7 +104,21 @@ export const formatDateTimeII = (date, time, tz) => formatDateTime("ii", date, t
 export const formatDateTimeZA = (date, time, tz) => formatDateTime("za", date, time, tz);
 
 // * Tibetan and Dzongkha
+/**
+ * Formats a date and time in Tibetan locale.
+ * @param {string} date Format: "yyyy-mm-dd", "yyyy/mm/dd", "yyyy-m-d", or "yyyy/m/d".
+ * @param {string} time Format: "hh:mm", "hh:m", "h:mm", or "h:m".
+ * @param {string} tz IANA time zone identifier.
+ * @return {string} The formatted date and time.
+ */
 export const formatDateTimeBO = (date, time, tz) => formatDateTime("bo", date, time, tz);
+/**
+ * Formats a date and time in Dzongkha locale.
+ * @param {string} date Format: "yyyy-mm-dd", "yyyy/mm/dd", "yyyy-m-d", or "yyyy/m/d".
+ * @param {string} time Format: "hh:mm", "hh:m", "h:mm", or "h:m".
+ * @param {string} tz IANA time zone identifier.
+ * @return {string} The formatted date and time.
+ */
 export const formatDateTimeDZ = (date, time, tz) => formatDateTime("dz", date, time, tz);
 
 // * South Asian
@@ -89,7 +140,6 @@ export const formatDateTimeKN = (date, time, tz) => formatDateTime("kn", date, t
 export const formatDateTimeML = (date, time, tz) => formatDateTime("ml", date, time, tz);
 export const formatDateTimeSAT = (date, time, tz) => formatDateTime("sat", date, time, tz);
 export const formatDateTimeSI = (date, time, tz) => formatDateTime("si", date, time, tz);
-export const formatDateTimeDV = (date, time, tz) => formatDateTime("dv", date, time, tz);
 
 // * Central Asian
 export const formatDateTimeTR = (date, time, tz) => formatDateTime("tr", date, time, tz);
@@ -175,6 +225,13 @@ export const formatDateTimeHO = (date, time, tz) => formatDateTime("ho", date, t
 export const formatDateTimeHAW = (date, time, tz) => formatDateTime("haw", date, time, tz);
 
 // * Western European
+/**
+ * Formats a date and time in English locale.
+ * @param {string} date Format: "yyyy-mm-dd", "yyyy/mm/dd", "yyyy-m-d", or "yyyy/m/d".
+ * @param {string} time Format: "hh:mm", "hh:m", "h:mm", or "h:m".
+ * @param {string} tz IANA time zone identifier.
+ * @return {string} The formatted date and time.
+ */
 export const formatDateTimeEN = (date, time, tz) => formatDateTime("en", date, time, tz);
 export const formatDateTimeGV = (date, time, tz) => formatDateTime("gv", date, time, tz);
 export const formatDateTimeGD = (date, time, tz) => formatDateTime("gd", date, time, tz);
@@ -253,6 +310,13 @@ export const formatDateTimeSV = (date, time, tz) => formatDateTime("sv", date, t
 export const formatDateTimeFI = (date, time, tz) => formatDateTime("fi", date, time, tz);
 
 // * Auxillary Languages
+/**
+ * Formats a date and time in Esperanto locale.
+ * @param {string} date Format: "yyyy-mm-dd", "yyyy/mm/dd", "yyyy-m-d", or "yyyy/m/d".
+ * @param {string} time Format: "hh:mm", "hh:m", "h:mm", or "h:m".
+ * @param {string} tz IANA time zone identifier.
+ * @return {string} The formatted date and time.
+ */
 export const formatDateTimeEO = (date, time, tz) => formatDateTime("eo", date, time, tz);
 export const formatDateTimeIO = (date, time, tz) => formatDateTime("io", date, time, tz);
 export const formatDateTimeIA = (date, time, tz) => formatDateTime("ia", date, time, tz);
@@ -272,5 +336,6 @@ export const formatDateTimePS = (date, time, tz) => formatDateTime("ps", date, t
 export const formatDateTimeUG = (date, time, tz) => formatDateTime("ug", date, time, tz);
 export const formatDateTimeMZN = (date, time, tz) => formatDateTime("mzn", date, time, tz);
 export const formatDateTimeCKB = (date, time, tz) => formatDateTime("ckb", date, time, tz);
+export const formatDateTimeDV = (date, time, tz) => formatDateTime("dv", date, time, tz);
 export const formatDateTimeHE = (date, time, tz) => formatDateTime("he", date, time, tz);
 export const formatDateTimeYI = (date, time, tz) => formatDateTime("yi", date, time, tz);

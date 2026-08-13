@@ -62,14 +62,41 @@ export const SKILLS = {
     "Next.js",
     "Vue.js",
     "Angular",
+    "Flutter",
+    "Tailwind",
   ],
-  backEndSkills: ["JavaScript ES6", "Node.js", "Express.js", "EJS", "REST API", "OAuth 2.0"],
+  backEndSkills: [
+    "JavaScript ES6",
+    "Node.js",
+    "Express.js",
+    "EJS",
+    "Dart",
+    "REST API",
+    "OAuth 2.0",
+  ],
   databaseSkills: ["PostgreSQL", "MySQL 8.0", "MongoDB", "Mongoose"],
   otherSkills: ["LaTeX 2ε", "Unity", "C#"],
 };
 
-// * format date: yyyy-mm-dd || yyyy/mm/dd || yyyy-m-d || yyyy/m/d
-// * format time: hh:mm || h:mm
+/**
+ * @typedef {Object} Portfolio
+ * @property {string} id
+ * @property {string} link
+ * @property {string} sourceCode
+ * @property {string[]} tools
+ * @property {string} establishedDate - format: yyyy-mm-dd || yyyy/mm/dd || yyyy-m-d || yyyy/m/d
+ * @property {string} establishedTime - format: hh:mm || h:mm
+ * @property {string} establishedTimeZone
+ * @property {string} titleEN
+ * @property {string} titleEO
+ * @property {string} titleID
+ * @property {string} titleJA
+ * @property {string} descriptionEN
+ * @property {string} descriptionEO
+ * @property {string} descriptionID
+ * @property {string} descriptionJA
+ */
+/** @typedef {Portfolio[]} */
 export const PORTFOLIOS = [
   {
     id: "realtime-calendar",
@@ -80,17 +107,17 @@ export const PORTFOLIOS = [
     establishedTime: "04:30",
     establishedTimeZone: "Asia/Jakarta",
     titleEN: "Multilingual Real-Time Calendar",
+    titleEO: "Multlingve Realtempa Kalendaro",
     titleID: "Kalender Waktu-Nyata Multibahasa",
     titleJA: "多言語・リアルタイムなカレンダー",
-    titleEO: "Multlingve Realtempa Kalendaro",
     descriptionEN:
       "A web application where user can choose their own language(s) to display a realtime calendar.",
+    descriptionEO:
+      "La retaplikaĵo kie uzantoj povas elekti ilian lingvo(j)n por montri la realtempan kalendaron.",
     descriptionID:
       "Sebuah aplikasi web di mana pengguna dapat memilih bahasanya sendiri untuk menampilkan kalender secara waktu-nyata.",
     descriptionJA:
       "ユーザーは自言語を選択してリアルタイムなカレンダーを表示するためのウェブアプリです。",
-    descriptionEO:
-      "La retaplikaĵo kie uzantoj povas elekti ilian lingvo(j)n por montri la realtempan kalendaron.",
   },
   {
     id: "kanji-lookup",
@@ -101,17 +128,17 @@ export const PORTFOLIOS = [
     establishedTime: "22:30",
     establishedTimeZone: "Asia/Jakarta",
     titleEN: "Kanji Lookup",
+    titleEO: "Kanĝijn Serĉi",
     titleID: "Cari Kanji",
     titleJA: "漢字検索",
-    titleEO: "Kanĝijn Serĉi",
     descriptionEN:
       "A web application where user can enter Japanese kanji to get its information or words containing it, or a kanji reading to get kanjis with such reading.",
+    descriptionEO:
+      "La retaplikaĵo kie uzantoj povas enirigi japanan kanĝijn por trovi ĝian informojn aŭ vortojn kiu enhavas ĝin, aŭ la legadon de kanĝijn por trovi kanĝijn kun tian sin.",
     descriptionID:
       "Sebuah aplikasi web di mana pengguna dapat memasukkan kanji bahasa Jepang untuk menampilkan informasi mengenai atau kata-kata yang mengandung kanji tersebut, atau memasukkan suatu cara baca kanji untuk mendapatkan kanji dengan cara baca tersebut.",
     descriptionJA:
       "ユーザーは日本語の漢字を入力してその漢字の情報又はその漢字を含む単語を入手するため、又は訓読み・音読みを入力してその読み方で漢字一覧を入手するためのウェブアプリです。",
-    descriptionEO:
-      "La retaplikaĵo kie uzantoj povas enirigi japanan kanĝijn por trovi ĝian informojn aŭ vortojn kiu enhavas ĝin, aŭ la legadon de kanĝijn por trovi kanĝijn kun tian sin.",
   },
   {
     id: "landing-page",
@@ -122,17 +149,24 @@ export const PORTFOLIOS = [
     establishedTime: "23:30",
     establishedTimeZone: "Asia/Jakarta",
     titleEN: "My Portfolio Website",
+    titleEO: "Mia Pordfolia Retejo",
     titleID: "Situs Portofolio Saya",
     titleJA: "私のポートフォリオウェブサイト",
-    titleEO: "Mia Pordfolia Retejo",
     descriptionEN: "A simple landing page built only by HTML, CSS, and JavaScript.",
+    descriptionEO: "La simpla surteriĝa paĝo konstruita nur per HTML, CSS, kaj ĜavaSkripto.",
     descriptionID:
       "Sebuah laman arahan sederhana yang dibuat hanya menggunakan HTML, CSS, dan JavaScript.",
     descriptionJA: "HTML・CSS・JavaScriptだけで作成されたシンプルなレンディング・ページです。",
-    descriptionEO: "La simpla surteriĝa paĝo konstruita nur per HTML, CSS, kaj ĜavaSkripto.",
   },
 ];
 
+/**
+ * @typedef {Object} ExcerptObject
+ * @property {string} lang
+ * @property {string[]} fonts
+ * @property {string} excerpt
+ */
+/** @typedef {ExcerptObject[]} */
 export const GYEE_EXCERPTS = [
   {
     lang: "en",

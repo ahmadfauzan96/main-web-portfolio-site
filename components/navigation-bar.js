@@ -8,6 +8,11 @@ import styles from "./navigation-bar.module.css";
 export default function NavigationBar() {
   const pathname = usePathname();
   const n = useTranslations("navbar");
+  /**
+   * Determine different CSS classes based on the current path.
+   * @param {string} path The path to determine the CSS class.
+   * @return {string} The CSS classes for each path.
+   */
   const cssClasses = path => styles.link + (pathname === path ? " " + styles.active : "");
 
   return (

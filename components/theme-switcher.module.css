@@ -11,25 +11,53 @@
   border-width: 1px;
   inline-size: 2.5rem;
   block-size: 2.5rem;
-  border-color: light-dark(#1f2937, #e2e2b6);
-  color: light-dark(#1f2937, #e2e2b6);
-  @supports (color: oklch(0% 0 0)) {
-    border-color: light-dark(oklch(27.808% 0.02963 256.871), oklch(90.172% 0.05771 107.539));
-    color: light-dark(oklch(27.808% 0.02963 256.871), oklch(90.172% 0.05771 107.539));
+  border-color: light-dark(#1f2937ff, #e2e2b6ff);
+  color: light-dark(#1f2937ff, #e2e2b6ff);
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    border-color: light-dark(
+      oklch(27.808% 0.02963 256.871 / 1),
+      oklch(90.172% 0.05771 107.539 / 1)
+    );
+    color: light-dark(oklch(27.808% 0.02963 256.871 / 1), oklch(90.172% 0.05771 107.539 / 1));
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    border-color: light-dark(
+      color(display-p3 0.1294 0.1596 0.211 / 1),
+      color(display-p3 0.8863 0.8863 0.7314 / 1)
+    );
+    color: light-dark(
+      color(display-p3 0.1294 0.1596 0.211 / 1),
+      color(display-p3 0.8863 0.8863 0.7314 / 1)
+    );
   }
 }
 
 .button:hover {
-  background-color: light-dark(#e8e5da, #304c89);
-  @supports (color: oklch(0% 0 0)) {
-    background-color: light-dark(oklch(92.122% 0.01496 94.236), oklch(42.705% 0.10687 263.902));
+  background-color: light-dark(#e8e5daff, #304c89ff);
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    background-color: light-dark(
+      oklch(92.122% 0.01496 94.236 / 1),
+      oklch(42.705% 0.10687 263.902 / 1)
+    );
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    background-color: light-dark(
+      color(display-p3 0.9077 0.8984 0.8591 / 1),
+      color(display-p3 0.2125 0.2951 0.5205 / 1)
+    );
   }
 }
 
 .button svg {
   display: block;
-  color: light-dark(#03346e, #e2e2b6);
-  @supports (color: oklch(0% 0 0)) {
-    color: light-dark(oklch(33.318% 0.11207 256.531), oklch(90.172% 0.05771 107.539));
+  color: light-dark(#03346eff, #e2e2b6ff);
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    color: light-dark(oklch(33.318% 0.11207 256.531 / 1), oklch(90.172% 0.05771 107.539 / 1));
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    color: light-dark(
+      color(display-p3 0.0772 0.2004 0.4162 / 1),
+      color(display-p3 0.8863 0.8863 0.7314 / 1)
+    );
   }
 }

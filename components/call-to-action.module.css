@@ -8,15 +8,22 @@
 .icon {
   background-color: transparent;
   border: none;
-  color: light-dark(#021526, #e2e2b6);
-  @supports (color: oklch(0% 0 0)) {
-    color: light-dark(oklch(18.969% 0.04391 246.281), oklch(90.172% 0.05771 107.539));
+  color: light-dark(#021526ff, #e2e2b6ff);
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    color: light-dark(oklch(18.969% 0.04391 246.281 / 1), oklch(90.172% 0.05771 107.539 / 1));
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    color: light-dark(color(display-p3 0.0237 0.0806 0.1437 / 1), color(display-p3 0.8863 0.8863 0.7314 / 1));
   }
 }
 
 .icon:hover {
-  @supports (color: oklch(0% 0 0)) {
-    color: light-dark(oklch(42.705% 0.10687 263.902), oklch(64.797% 0.13064 92.151));
+  color: light-dark(#304c89ff, #ab8b09ff);
+  @supports (color: oklch(0% 0 0 / 0.5)) {
+    color: light-dark(oklch(42.705% 0.10687 263.902 / 1), oklch(64.797% 0.13064 92.151 / 1));
+  }
+  @supports (color: color(display-p3 0 0 0 / 0.5)) {
+    color: light-dark(color(display-p3 0.2125 0.2951 0.5205 / 1), color(display-p3 0.6506 0.5499 0.1833 / 1));
   }
 }
 

@@ -1,3 +1,8 @@
+/**
+ * Determine the font family for non-Latin, non-Greek, and non-Cyrillic scripts based on the provided language code.
+ * @param {string} lang The language code.
+ * @return {string|undefined} The font family for the specified language, or undefined if not applicable.
+ */
 export const nonLGCFont = lang =>
   lang === "ja"
     ? "Noto Sans JP"
@@ -81,14 +86,20 @@ export const nonLGCFont = lang =>
                                                           ? "Noto Sans Ethiopic"
                                                           : undefined;
 
+/**
+ * Determines the appropriate CSS class for the header based on the locale.
+ * @param {string} locale The language code.
+ * @param {{readonly [key: string]: string}} styles The styles object compiled by CSS Module.
+ * @return {string|undefined} The CSS class for the header based on the locale, or undefined if not applicable.
+ */
 export const cssHeaderClass = (locale, styles) =>
   locale === "ja"
     ? styles["header-ja"]
     : locale === "ko"
       ? styles["header-ko"]
-      : locale === "zh-hans" || locale === "zh-Hans"
+      : locale === "zh-Hans"
         ? styles["header-zhs"]
-        : locale === "zh-hant" || locale === "zh-Hant"
+        : locale === "zh-Hant"
           ? styles["header-zht"]
           : locale === "yue"
             ? styles["header-yue"]
@@ -100,7 +111,7 @@ export const cssHeaderClass = (locale, styles) =>
                   ? styles["header-lo"]
                   : locale === "km"
                     ? styles["header-km"]
-                    : locale === "my" || locale === "my-qaag" || locale === "my-Qaag"
+                    : locale === "my" || locale === "my-Qaag"
                       ? styles["header-my"]
                       : locale === "bn" || locale === "as"
                         ? styles["header-bn"]
@@ -128,8 +139,7 @@ export const cssHeaderClass = (locale, styles) =>
                                               ? styles["header-dv"]
                                               : locale === "bo" || locale === "dz"
                                                 ? styles["header-bo"]
-                                                : locale.includes("arab") ||
-                                                    locale.includes("Arab") ||
+                                                : locale.includes("Arab") ||
                                                     locale === "ar" ||
                                                     locale === "fa" ||
                                                     locale === "prs" ||
@@ -146,8 +156,7 @@ export const cssHeaderClass = (locale, styles) =>
                                                     locale === "mzn" ||
                                                     locale === "pnb"
                                                   ? styles["header-ar"]
-                                                  : locale.includes("hebr") ||
-                                                      locale.includes("Hebr") ||
+                                                  : locale.includes("Hebr") ||
                                                       locale === "he" ||
                                                       locale === "yi"
                                                     ? styles["header-he"]
@@ -161,6 +170,13 @@ export const cssHeaderClass = (locale, styles) =>
                                                           ? styles["header-am"]
                                                           : undefined;
 
+/** @typedef {Record<string, string | number | Date>} translatorValues */
+/** @typedef {import('next-intl').Formats} Formats */
+/**
+ * Determine the label for the locale selector based on the provided locale and translator.
+ * @param {string} locale The locale code.
+ * @param {(key: string, values?: translatorValues | undefined, formats?: Formats | undefined) => string} translator The translator function that returns a translated string based on locale provided.
+ */
 export const localeSelectorLabel = (locale, translator) => {
   if (translator !== "") {
     return translator;
@@ -184,7 +200,7 @@ export const localeSelectorLabel = (locale, translator) => {
         return "ភាសាគេហទំព័រ";
       case "my":
         return "ဆိုက်ဘာသာစကား";
-      case "my-qaag" || "my-Qaag":
+      case "my-Qaag":
         return "ဆိုက္ဘာသာစကား";
       case "shn":
         return "ၽႃႇသႃႇဝႅပ်ႉသၢႆႉ";
@@ -312,9 +328,9 @@ export const localeSelectorLabel = (locale, translator) => {
         return "Сайтын хэл";
       case "ko":
         return "사이트 언어";
-      case "zh" || "zh-hans" || "zh-Hans":
+      case "zh" || "zh-Hans":
         return "网站语言";
-      case "zh-hant" || "zh-Hant" || "yue":
+      case "zh-Hant" || "yue":
         return "網站語言";
       case "hi" || "mr" || "ne" || "sa":
         return "साइट भाषा";
@@ -322,9 +338,9 @@ export const localeSelectorLabel = (locale, translator) => {
         return "সাইটের ভাষা";
       case "as":
         return "চাইট ভাষা";
-      case "pa" || "pa-guru" || "pa-Guru":
+      case "pa" || "pa-Guru":
         return "ਸਾਈਟ ਭਾਸ਼ਾ";
-      case "pa-arab" || "pa-Arab" || "pnb":
+      case "pa-Arab" || "pnb":
         return "سائٹ دی بولی";
       case "gu":
         return "સાઇટ ભાષા";
@@ -338,7 +354,7 @@ export const localeSelectorLabel = (locale, translator) => {
         return "ಸೈಟ್ ಭಾಷೆ";
       case "ml":
         return "സൈറ്റ് ഭാഷ";
-      case "mni-mtei" || "mni-Mtei":
+      case "mni-Mtei":
         return "ꯁꯥꯏꯠ ꯂꯦꯉ꯭ꯒꯨꯌꯦꯖ꯫";
       case "mni":
         return "সাইট ভাষা";

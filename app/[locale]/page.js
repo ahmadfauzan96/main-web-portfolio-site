@@ -119,7 +119,9 @@ export default async function HomePage({ params }) {
                 <li key={title}>
                   {s.rich(title + ".title", {
                     strong: chunks => <strong>{chunks}</strong>,
+                    b: chunks => <strong>{chunks}</strong>,
                     em: chunks => <em>{chunks}</em>,
+                    i: chunks => <em>{chunks}</em>,
                     u: chunks => <u>{chunks}</u>,
                     cite: chunks => <cite>{chunks}</cite>,
                   })}
