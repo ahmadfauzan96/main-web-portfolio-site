@@ -3,38 +3,38 @@
  * @param {string[]} array - The array of strings.
  * @param {string} element - The current element.
  */
-export const addCommaLGC = (array, element) => (element !== array.at(-1) ? ", " : "");
+export const addCommaLGC = (array, element) => (array.at(-1) !== element ? ", " : "");
 /**
  * Adds a comma for any Arabic-based language after an element in an array of strings, except for the last element.
  * @param {string[]} array - The array of strings.
  * @param {string} element - The current element.
  */
-export const addCommaARA = (array, element) => (element !== array.at(-1) ? "، " : "");
+export const addCommaARA = (array, element) => (array.at(-1) !== element ? "، " : "");
 /**
  * Adds a Japanese comma after an element in an array of strings, except for the last element.
  * @param {string[]} array - The array of strings.
  * @param {string} element - The current element.
  */
-export const addCommaJPN = (array, element) => (element !== array.at(-1) ? "、" : "");
+export const addCommaJPN = (array, element) => (array.at(-1) !== element ? "、" : "");
 /**
  * Adds a Chinese comma after an element in an array of strings, except for the last element.
  * @param {string[]} array - The array of strings.
  * @param {string} element - The current element.
  */
-export const addCommaZHO = (array, element) => (element !== array.at(-1) ? "，" : "");
+export const addCommaZHO = (array, element) => (array.at(-1) !== element ? "，" : "");
 /**
- * Adds a Javanese comma after an element in an array of strings, except for the last element.
+ * Adds a Javanese comma after an element in an array of strings, except for the last element not ended by ꧀.
  * @param {string[]} array - The array of strings.
  * @param {string} element - The current element.
  */
 export const addCommaJAV = (array, element) =>
-  element.endsWith("꧀") ? "꧈" : element === array.at(-1) ? "꧉" : " ";
+  element.endsWith("꧀") ? "꧈" : array.at(-1) === element ? "꧉" : " ";
 /**
  * Adds a Tibetan danda after an element in an array of strings, except for the last element.
  * @param {string[]} array - The array of strings.
  * @param {string} element - The current element.
  */
-export const addDandaBOD = (array, element) => (element !== array.at(-1) ? "།" : "");
+export const addDandaBOD = (array, element) => (array.at(-1) !== element ? "།" : "");
 
 /**
  * Adds a comma for given language after an element in an array of strings, except for the last element.

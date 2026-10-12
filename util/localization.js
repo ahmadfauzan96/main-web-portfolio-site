@@ -170,233 +170,137 @@ export const cssHeaderClass = (locale, styles) =>
                                                           ? styles["header-am"]
                                                           : undefined;
 
-/** @typedef {Record<string, string | number | Date>} translatorValues */
 /** @typedef {import('next-intl').Formats} Formats */
+/** @typedef {(key: string, values?: Record<string, string | number | Date> | undefined, formats?: Formats | undefined) => string} Translator */
 /**
  * Determine the label for the locale selector based on the provided locale and translator.
  * @param {string} locale The locale code.
- * @param {(key: string, values?: translatorValues | undefined, formats?: Formats | undefined) => string} translator The translator function that returns a translated string based on locale provided.
+ * @param {Translator} translator The translator function that returns a translated string based on locale provided.
+ * @return {Translator|string} The label for the locale selector based on the provided locale and translator.
  */
-export const localeSelectorLabel = (locale, translator) => {
-  if (translator !== "") {
-    return translator;
-  } else {
-    switch (locale) {
-      case "ms":
-        return "Bahasa Tapak";
-      case "jv" || "su":
-        return "Basa Situs";
-      case "tl":
-        return "Wika ng Site";
-      case "tet":
-        return "Lian Site";
-      case "vi":
-        return "Ngôn ngữ trang web";
-      case "th":
-        return "ภาษาของไซต์";
-      case "lo":
-        return "ພາສາເວັບໄຊ";
-      case "km":
-        return "ភាសាគេហទំព័រ";
-      case "my":
-        return "ဆိုက်ဘာသာစကား";
-      case "my-Qaag":
-        return "ဆိုက္ဘာသာစကား";
-      case "shn":
-        return "ၽႃႇသႃႇဝႅပ်ႉသၢႆႉ";
-      case "pt":
-        return "Idioma do site";
-      case "es":
-        return "Idioma del sitio";
-      case "eu":
-        return "Gunearen hizkuntza";
-      case "gl":
-        return "Idioma do sitio";
-      case "ca":
-        return "Idioma del lloc";
-      case "fr":
-        return "Langue du site";
-      case "br":
-        return "Yezh al lec'hienn";
-      case "co":
-        return "Lingua di u situ";
-      case "oc":
-        return "Lenga del sit";
-      case "nl":
-        return "Sitetaal";
-      case "af":
-        return "Taal van die webwerf";
-      case "fy":
-        return "Taal fan 'e side";
-      case "lb":
-        return "Sprooch vum Site";
-      case "de":
-        return "Website-Sprache";
-      case "it":
-        return "Lingua del sito";
-      case "mt":
-        return "Lingwa tas-Sit";
-      case "ga":
-        return "Teanga an tSuímh";
-      case "gd":
-        return "Cànan na Làraich";
-      case "cy":
-        return "Iaith y Wefan";
-      case "mi":
-        return "Reo Pae";
-      case "haw":
-        return "ʻŌlelo Pūnaewele";
-      case "to":
-        return "Lea 'o e Saiti";
-      case "sm":
-        return "Gagana o le Upega Tafaʻilagi";
-      case "ty":
-        return "Reo o te tahua itenati";
-      case "is":
-        return "Tungumál vefsvæðis";
-      case "fo":
-        return "Síðumál";
-      case "kl":
-        return "Site Oqaatsit";
-      case "da":
-        return "Webstedssprog";
-      case "no" || "nb" || "nn":
-        return "Språk på nettstedet";
-      case "se":
-        return "Siiddu giella";
-      case "sv":
-        return "Webbplatsens språk";
-      case "fi":
-        return "Sivuston kieli";
-      case "et":
-        return "Saidi keel";
-      case "ltg":
-        return "Saīta volūda";
-      case "lv":
-        return "Vietnes valoda";
-      case "lt":
-        return "Svetainės kalba";
-      case "pl":
-        return "Język witryny";
-      case "cs":
-        return "Jazyk webu";
-      case "sk":
-        return "Jazyk stránky";
-      case "hu":
-        return "Webhely nyelve";
-      case "sl":
-        return "Jezik spletnega mesta";
-      case "hr":
-        return "Jezik web-mjesta";
-      case "sr" || "sr-Cyrl":
-        return "Језик веб-сајта";
-      case "sr-Latn":
-        return "Jezik veb-sajta";
-      case "bs":
-        return "Jezik sajta";
-      case "sq":
-        return "Gjuha e faqes";
-      case "ro":
-        return "Limba site-ului";
-      case "el":
-        return "Γλώσσα ιστότοπου";
-      case "ru":
-        return "Язык сайта";
-      case "bg":
-        return "Език на сайта";
-      case "be":
-        return "Мова сайта";
-      case "uk":
-        return "Мова сайту";
-      case "mk":
-        return "Јазик на страницата";
-      case "tr":
-        return "Site Dili";
-      case "az":
-        return "Sayt Dili";
-      case "tk":
-        return "Saýt dili";
-      case "uz":
-        return "Sayt tili";
-      case "ky":
-        return "Сайттын тили";
-      case "tg":
-        return "Забони сайт";
-      case "kk":
-        return "Сайт тілі";
-      case "mn":
-        return "Сайтын хэл";
-      case "ko":
-        return "사이트 언어";
-      case "zh" || "zh-Hans":
-        return "网站语言";
-      case "zh-Hant" || "yue":
-        return "網站語言";
-      case "hi" || "mr" || "ne" || "sa":
-        return "साइट भाषा";
-      case "bn":
-        return "সাইটের ভাষা";
-      case "as":
-        return "চাইট ভাষা";
-      case "pa" || "pa-Guru":
-        return "ਸਾਈਟ ਭਾਸ਼ਾ";
-      case "pa-Arab" || "pnb":
-        return "سائٹ دی بولی";
-      case "gu":
-        return "સાઇટ ભાષા";
-      case "or":
-        return "ସାଇଟ୍ ଭାଷା";
-      case "ta":
-        return "தள மொழி";
-      case "te":
-        return "సైట్ భాష";
-      case "kn":
-        return "ಸೈಟ್ ಭಾಷೆ";
-      case "ml":
-        return "സൈറ്റ് ഭാഷ";
-      case "mni-Mtei":
-        return "ꯁꯥꯏꯠ ꯂꯦꯉ꯭ꯒꯨꯌꯦꯖ꯫";
-      case "mni":
-        return "সাইট ভাষা";
-      case "sat":
-        return "ᱥᱟᱭᱤᱴ ᱯᱟᱹᱨᱥᱤ";
-      case "si":
-        return "අඩවි භාෂාව";
-      case "dv":
-        return "ސައިޓް ލޭންގުއޭޖް";
-      case "bo":
-        return "དྲ་ཚིགས་ཀྱི་སྐད་ཡིག";
-      case "dz":
-        return "ས་ཁོངས་ཀྱི་སྐད་ཡིག།";
-      case "ar":
-        return "لغة الموقع";
-      case "fa" || "prs":
-        return "زبان سایت";
-      case "ur":
-        return "سائٹ کی زبان";
-      case "sd":
-        return "سائيٽ جي ٻولي";
-      case "ps":
-        return "د سایټ ژبه";
-      case "ug":
-        return "بېكەت تىلى";
-      case "ckb":
-        return "زمانی سایت";
-      case "he":
-        return "שפת האתר";
-      case "yi":
-        return "פּלאַץ שפּראַך";
-      case "hy":
-        return "Կայքի լեզու";
-      case "ka":
-        return "საიტის ენა";
-      case "am":
-        return "የጣቢያ ቋንቋ";
-      case "ti":
-        return "ቋንቋ ሳይት።";
-
-      default:
-        return "Site Language";
-    }
-  }
-};
+export const localeSelectorLabel = (locale, translator) =>
+  translator && (translator !== null || translator !== "")
+    ? translator
+    : ({
+        ms: "Bahasa Tapak",
+        jv: "Basa Situs",
+        su: "Basa Situs",
+        tl: "Wika ng Site",
+        fil: "Wika ng Site",
+        tet: "Lian Site",
+        vi: "Ngôn ngữ trang web",
+        th: "ภาษาของเว็บไซต์",
+        lo: "ພາສາເວັບໄຊຕ໌",
+        km: "ភាសាគេហទំព័រ",
+        my: "ဆိုက်ဘာသာစကား",
+        "my-Qaag": "ဆိုက္ဘာသာစကား",
+        shn: "ၽႃႇသႃႇဝႅပ်ႉသၢႆႉ",
+        pt: "Idioma do site",
+        es: "Idioma del sitio",
+        eu: "Gunearen hizkuntza",
+        gl: "Idioma do sitio",
+        ca: "Idioma del lloc",
+        fr: "Langue du site",
+        br: "Yezh al lec'hienn",
+        co: "Lingua di u situ",
+        oc: "Lenga del sit",
+        nl: "Sitetaal",
+        af: "Taal van die webwerf",
+        fy: "Taal fan 'e side",
+        lb: "Sprooch vum Site",
+        de: "Website-Sprache",
+        it: "Lingua del sito",
+        mt: "Lingwa tas-Sit",
+        ga: "Teanga an tSuímh",
+        gd: "Cànan na Làraich",
+        cy: "Iaith y Wefan",
+        mi: "Reo Pae",
+        haw: "ʻŌlelo Pūnaewele",
+        to: "Lea 'o e Saiti",
+        sm: "Gagana o le Upega Tafaʻilagi",
+        ty: "Reo o te tahua itenati",
+        is: "Tungumál vefsvæðis",
+        fo: "Síðumál",
+        kl: "Site Oqaatsit",
+        da: "Webstedssprog",
+        no: "Språk på nettstedet",
+        nb: "Språk på nettstedet",
+        nn: "Språk på nettstedet",
+        se: "Siiddu giella",
+        sv: "Webbplatsens språk",
+        fi: "Sivuston kieli",
+        et: "Saidi keel",
+        ltg: "Saīta volūda",
+        lv: "Vietnes valoda",
+        lt: "Svetainės kalba",
+        pl: "Język witryny",
+        cs: "Jazyk webu",
+        sk: "Jazyk stránky",
+        hu: "Webhely nyelve",
+        sl: "Jezik spletnega mesta",
+        hr: "Jezik web-mjesta",
+        bs: "Jezik sajta",
+        "sr-Latn": "Jezik veb-sajta",
+        "sr-Cyrl": "Језик веб-сајта",
+        sr: "Језик веб-сајта",
+        mk: "Јазик на страницата",
+        sq: "Gjuha e faqes",
+        ro: "Limba site-ului",
+        el: "Γλώσσα ιστότοπου",
+        ru: "Язык сайта",
+        bg: "Език на сайта",
+        be: "Мова сайта",
+        uk: "Мова сайту",
+        tr: "Site Dili",
+        az: "Sayt Dili",
+        tk: "Saýt dili",
+        uz: "Sayt tili",
+        ky: "Сайттын тили",
+        tg: "Забони сайт",
+        kk: "Сайт тілі",
+        mn: "Сайтын хэл",
+        ko: "사이트 언어",
+        zh: "网站语言",
+        "zh-Hans": "网站语言",
+        "zh-Hant": "網站語言",
+        yue: "網站語言",
+        ii: "ꆈꌠ꒿ ꀒꎑ",
+        hi: "साइट भाषा",
+        mr: "साइट भाषा",
+        ne: "साइट भाषा",
+        sa: "साइट भाषा",
+        bn: "সাইটের ভাষা",
+        as: "চাইট ভাষা",
+        mni: "সাইট ভাষা",
+        "mni-Mtei": "ꯁꯥꯏꯠ ꯂꯦꯉ꯭ꯒꯨꯌꯦꯖ꯫",
+        pa: "ਸਾਈਟ ਭਾਸ਼ਾ",
+        "pa-Guru": "ਸਾਈਟ ਭਾਸ਼ਾ",
+        "pa-Arab": "سائٹ دی بولی",
+        pnb: "سائٹ دی بولی",
+        gu: "સાઇટ ભાષા",
+        or: "ସାଇଟ୍ ଭାଷା",
+        ta: "தள மொழி",
+        te: "సైట్ భాష",
+        kn: "ಸೈಟ್ ಭಾಷೆ",
+        ml: "സൈറ്റ് ഭാഷ",
+        sat: "ᱥᱟᱭᱤᱴ ᱯᱟᱹᱨᱥᱤ",
+        si: "අඩවි භාෂාව",
+        dv: "ސައިޓް ލޭންގުއޭޖް",
+        bo: "དྲ་ཚིགས་ཀྱི་སྐད་ཡིག",
+        dz: "ས་ཁོངས་ཀྱི་སྐད་ཡིག།",
+        ar: "لغة الموقع",
+        fa: "زبان سایت",
+        prs: "زبان سایت",
+        ur: "سائٹ کی زبان",
+        sd: "سائيٽ جي ٻولي",
+        ks: "سائٹ زبان",
+        ps: "د سایټ ژبه",
+        ug: "بېكەت تىلى",
+        ckb: "زمانی سایت",
+        he: "שפת האתר",
+        yi: "פּלאַץ שפּראַך",
+        hy: "Կայքի լեզու",
+        ka: "საიტის ენა",
+        am: "የጣቢያ ቋንቋ",
+        ti: "ቋንቋ ሳይት።",
+      }[locale] ?? "Site Language");
