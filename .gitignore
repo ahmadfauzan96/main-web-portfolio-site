@@ -39,5 +39,14 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-/websiteplanet.com-favicons.zip
-/favicon_io.zip
+websiteplanet.com-favicons.zip
+favicon_io.zip
+/favicons
+
+# next-i18next
+next-i18next.config.ts
+i18n.config.ts
+/public/locales
+/app/[lng]
+
+package-lock.json

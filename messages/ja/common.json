@@ -1,0 +1,11 @@
+{
+  "metadata": {
+    "title": "Ahmadの研究室",
+    "description": "Ahmad Fauzan Bagaskoroの主要ポートフォリオ・ウェブサイトです。"
+  },
+  "navbar": {
+    "home": "ホーム",
+    "portfolio": "ポートフォリオ",
+    "localeSelector": "サイト言語"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "metadata": {
+    "title": "Ahmad’s Laboratory",
+    "description": "Ahmad Fauzan Bagaskoro’s main portfolio site."
+  },
+  "navbar": {
+    "home": "Home",
+    "portfolio": "Portfolios",
+    "localeSelector": "Site Language"
+  }
+}

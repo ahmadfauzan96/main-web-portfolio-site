@@ -37,21 +37,13 @@ html {
   color-scheme: light dark; /* Enables light-dark() evaluation */
 }
 
-/* 2. Sync next-themes classes with the browser color-scheme */
-/* Attributes set to class */
-html.light {
-  color-scheme: light;
-}
-
-html.dark {
-  color-scheme: dark;
-}
-
-/* Attributes set to data-theme */
+/* 2. Sync next-themes classes with the browser color-scheme (Attributes can be set to either class, data-theme, or both) */
+html.light,
 html[data-theme="light"] {
   color-scheme: light;
 }
 
+html.dark,
 html[data-theme="dark"] {
   color-scheme: dark;
 }

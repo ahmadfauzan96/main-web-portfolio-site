@@ -1,0 +1,11 @@
+{
+  "metadata": {
+    "title": "Laboratorio de Ahmad",
+    "description": "Precipa pordfolioj retejo de Ahmad Fauzan Bagaskoro."
+  },
+  "navbar": {
+    "home": "Ĉefpaĝo",
+    "portfolio": "Pordfolioj",
+    "localeSelector": "Reteja Lingvo"
+  }
+}

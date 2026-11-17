@@ -1,0 +1,11 @@
+{
+  "metadata": {
+    "title": "Laboratorium Ahmad",
+    "description": "Situs portofolio utama Ahmad Fauzan Bagaskoro."
+  },
+  "navbar": {
+    "home": "Utama",
+    "portfolio": "Portofolio",
+    "localeSelector": "Bahasa Situs"
+  }
+}
