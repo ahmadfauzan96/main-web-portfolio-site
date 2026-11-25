@@ -1,5 +1,5 @@
 "use client";
-import type { JSX } from "react";
+import type { CSSProperties, JSX } from "react";
 import { type Locale, useLocale, useTranslations } from "next-intl";
 // import { usePathname, useRouter } from "next/navigation";
 import { usePathname, useRouter } from "@/i18n/routing";
@@ -20,7 +20,7 @@ export default function LocaleSwitcher(): JSX.Element {
    * @param lang The language code.
    * @return The font family for the specified language.
    */
-  const localeSelectorFont = (lang: string): string =>
+  const localeSelectorFont = (lang: string): CSSProperties["fontFamily"] =>
     `"Noto Sans", ${nonLGCFont(lang) ? nonLGCFont(lang) + ", " : ""}sans-serif`;
 
   function changeLocale(locale: Locale): void {
@@ -53,7 +53,6 @@ export default function LocaleSwitcher(): JSX.Element {
             lang={value}
             dir={direction(value)}
             style={{ fontFamily: localeSelectorFont(value) }}
-            suppressHydrationWarning={true}
           >
             {title}
           </option>

@@ -17,11 +17,12 @@ export default getRequestConfig(
     if (!hasLocale(routing.locales, locale)) locale = routing.defaultLocale;
 
     // * Configure translated JSON files separately
+    const abstractIntlMessages = async (namespace: string): Promise<AbstractIntlMessages> =>
+      (await import(`@/messages/${locale}/${namespace}.json`)).default as AbstractIntlMessages;
     const messages: AbstractIntlMessages = {
-      common: (await import(`@/messages/${locale}/common.json`)).default as AbstractIntlMessages,
-      home: (await import(`@/messages/${locale}/home.json`)).default as AbstractIntlMessages,
-      portfolio: (await import(`@/messages/${locale}/portfolio.json`))
-        .default as AbstractIntlMessages,
+      common: await abstractIntlMessages("common"),
+      home: await abstractIntlMessages("home"),
+      portfolio: await abstractIntlMessages("portfolio"),
     };
 
     return { locale, messages };

@@ -174,4 +174,6 @@ export const direction = (locale: string): "rtl" | "ltr" => {
     isRight2LeftScript(script)
     ? "rtl"
     : "ltr";
+
+  // return new Intl.Locale(locale).getTextInfo().direction ?? "ltr"; // since July 2026
 };
